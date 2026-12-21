@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Highwire · In-game comparisons</title>
+<style>
+:root{color-scheme:dark;background:#0c0e13;color:#f5f5f6;font:500 15px/1.45 system-ui,sans-serif;--red:#ff4056}
+*{box-sizing:border-box}body{margin:0}main{width:min(94vw,1480px,calc((100dvh - 218px)*1.778));min-width:min(94vw,700px);margin:clamp(15px,2.2vh,30px) auto 36px}
+header,.bar,footer,nav,.cluster{display:flex;justify-content:space-between;align-items:center;gap:10px}
+header{padding:0 0 14px;border-bottom:1px solid #333742}header span,h1,h2,p{margin:0}
+h1{letter-spacing:-.045em;font-weight:900;font-size:23px;font-style:italic;display:flex;gap:9px;align-items:center}
+h1::before{content:'';width:13px;height:21px;transform:skew(-22deg);background:linear-gradient(90deg,var(--red) 0 42%,transparent 42% 57%,var(--red) 57%)}
+header span,.meta,.side{font-size:11px;letter-spacing:.13em;text-transform:uppercase;font-weight:670;color:#b2b6c0}
+nav{justify-content:flex-start;gap:20px;flex-wrap:nowrap;overflow-x:auto;scrollbar-width:thin;scrollbar-color:#414650 transparent}button,a{color:inherit;background:none;border:0;cursor:pointer;font:inherit;text-decoration:none;white-space:nowrap;padding:0}
+button:focus-visible,a:focus-visible,input:focus-visible{outline:2px solid #ff8897;outline-offset:3px}
+nav button{height:48px;border-bottom:2px solid transparent;color:#a7aeb9;font-size:14px}
+nav button:hover{color:white}nav button[aria-pressed=true]{color:white;border-color:var(--red)}
+.bar{gap:16px;margin-bottom:9px}a{font-size:13px;color:#d0d3dc}a:hover{color:white}
+#screen{position:relative;isolation:isolate;aspect-ratio:16/9;width:100%;overflow:hidden;touch-action:pan-y;background:#03050a;--cut:50%}
+#screen img{width:100%;height:100%;position:absolute;inset:0;user-select:none;-webkit-user-drag:none;object-fit:contain}
+#before{clip-path:inset(0 calc(100% - var(--cut)) 0 0)}
+#screen input{margin:0;position:absolute;opacity:0;z-index:2;inset:0;display:block;width:100%;height:100%;cursor:ew-resize;appearance:none;background:none}
+#screen input::-webkit-slider-thumb{appearance:none;background:#fff;width:1px;height:100%}
+#screen input::-moz-range-thumb{width:1px;height:100%;border:none}
+#screen:focus-within{outline:2px solid #ff6c7e;outline-offset:2px}
+#handle{position:absolute;left:var(--cut);top:0;height:100%;width:2px;background:white;box-shadow:0 0 5px #0007;transform:translateX(-1px)}
+#handle span{display:flex;width:36px;height:36px;background:#fafafa;color:#17181c;font:bold 21px Arial;box-shadow:0 2px 8px #0006;align-items:center;justify-content:center;border-radius:50%;position:absolute;top:50%;left:1px;transform:translate(-50%,-50%);white-space:pre}
+.side{background:#0c0e14bd;padding:5px 9px;position:absolute;bottom:12px;border:1px solid #fff2;border-radius:3px;color:#fff}
+#left{left:12px}#right{right:12px}footer{margin-top:15px;align-items:start}
+h2{font-size:clamp(19px,2.1vw,26px);font-weight:660;letter-spacing:-.035em}
+p{margin-top:4px;max-width:740px;color:#b2b5bd;font-size:14px}
+.cluster{gap:0;border:1px solid #3c4049;border-radius:6px;overflow:hidden;flex-shrink:0}
+.cluster button{padding:7px 11px;color:#bbc0ca;font-size:13px}.cluster button[aria-pressed=true]{color:#fff;background:#343842}
+.cluster button:hover{background:#262930}
+#screen.solo #handle,#screen.first #right,#screen.last #left{display:none}
+#screen:fullscreen{margin:auto;display:grid;align-items:center;background:black;aspect-ratio:auto}
+.note{font-size:12px;color:#9298a7;letter-spacing:.002em;margin-top:12px}#open{font-size:13px;padding:7px 0;flex-shrink:0}.downloads{display:flex;gap:12px;align-items:center;flex-wrap:wrap}.downloads a{color:#ddd;border-bottom:1px dotted #657383}
+@media(max-width:700px){header span{font-size:9px;max-width:140px;text-align:right}main{width:94vw}nav{gap:15px;flex-wrap:nowrap;overflow-x:auto}nav button{height:44px;font-size:13px}.bar{gap:12px}footer{flex-direction:column-reverse;gap:12px}.cluster{width:100%}.cluster button{flex:1}.side{font-size:9px;bottom:8px}#handle span{width:28px;height:28px;font-size:16px}#open{font-size:0}#open:after{content:'⛶';font-size:19px}h1{font-size:20px}p{font-size:13px}}
+</style></head>
+<body><main>
+<header><h1>HIGHWIRE</h1><span>Cloud build &nbsp; / &nbsp; Render review</span></header>
+<div class="bar"><nav aria-label="Choose scene"></nav><button id="open" aria-label="View full screen">Full screen &nbsp;⛶</button></div>
+<div id="screen"><img id="after" alt="New in-game capture"><img id="before" alt="Earlier in-game capture">
+<span id="left" class="side">Earlier</span><span id="right" class="side">Revised</span>
+<div id="handle" aria-hidden="true"><span>‹ ›</span></div><input aria-label="Comparison slider" id="split" type="range" min="0" max="100" value="50" step=".25"></div>
+<footer><div><h2></h2><p id="detail"></p></div><div class="cluster"><button id="a">Earlier</button><button id="both">Compare</button><button id="b">Revised</button></div></footer>
+<p class="note">Drag to compare. Press C to switch frames or focus the divider and use the arrow keys. All frames came from the game and are included here.</p>
+<div class="downloads note"><span>Original PNGs</span><a id="saveA"></a><a id="saveB"></a></div>
+</main><script>
+const views=/*IN_GAME_CAPTURES*/[]
+const el=id=>document.getElementById(id), display=el('screen'), control=el('split')
+function split(v){
+  control.value=v
+  display.style.setProperty('--cut',v+'%')
+  display.className=v===100?'solo first':v===0?'solo last':''
+  el('a').setAttribute('aria-pressed',v===100)
+  el('b').setAttribute('aria-pressed',v===0)
+  el('both').setAttribute('aria-pressed',v!==100&&v!==0)
+}
+function show(v){
+ el('before').src=v.a;el('after').src=v.b
+ const titles=v.labels||['Earlier','Revised']
+ for(const [id,key,i] of [['saveA','a',0],['saveB','b',1]]) {
+   const anchor=el(id)
+   anchor.href=v[key]
+   anchor.download='Highwire-'+v.id+'-'+key+'.png'
+   anchor.textContent=titles[i]+' · '+v[key+'w'].join(' × ')
+ }
+ el('before').alt=v.title+' · '+titles[0]
+ el('after').alt=v.title+' · '+titles[1]
+ el('a').textContent=el('left').textContent=titles[0]
+ el('b').textContent=el('right').textContent=titles[1]
+ document.querySelector('h2').textContent=v.title;el('detail').textContent=v.summary
+ document.querySelectorAll('nav button').forEach(b=>b.setAttribute('aria-pressed',v.id===b.dataset.tab))
+ split(50)
+}
+for(const v of views){const q=document.createElement('button');q.dataset.tab=v.id;q.textContent=v.name;q.onclick=()=>show(v);document.querySelector('nav').append(q)}
+control.oninput=()=>split(+control.value)
+el('a').onclick=()=>split(100)
+el('b').onclick=()=>split(0)
+el('both').onclick=()=>split(50)
+el('open').onclick=()=>document.fullscreenElement?document.exitFullscreen():display.requestFullscreen?.()
+if(!display.requestFullscreen)el('open').hidden=true
+document.addEventListener('keydown',e=>{
+ if(e.code!=='KeyC' || e.altKey || e.ctrlKey || e.metaKey || e.repeat)return
+ split(control.value==='0'?100:0)
+})
+show(views.find(v=>v.id===location.hash.slice(1))||views[0])
+</script></body></html>

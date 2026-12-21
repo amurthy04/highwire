@@ -1,0 +1,261 @@
+/* Keep the street visible between the two reach zones. */
+body[data-input=touch] :is(#status,#powers,#help-box,#district-line kbd,#speed){display:none}
+body[data-input=touch] #touch-controls{
+  --tap:clamp(44px,min(9.4vw,13.6vh),68px);--tap-gap:clamp(6px,.85vw,10px);
+  position:absolute;right:max(14px,env(safe-area-inset-right));bottom:max(14px,env(safe-area-inset-bottom));
+  display:grid;grid-template-columns:repeat(3,var(--tap));grid-template-rows:repeat(3,var(--tap));gap:var(--tap-gap);
+  touch-action:none;user-select:none
+}
+#touch-controls button{
+  border-radius:50%;box-shadow:0 3px 10px #01051547,inset 0 1px #fff3;background:linear-gradient(#172a3e6e,#03102296);
+  color:#fff;display:grid;align-content:center;justify-items:center;gap:.2em;
+  font-size:calc(var(--tap)*.17);font-weight:800;text-shadow:var(--shadow);border:1px solid #e1f5ff8a;
+  -webkit-touch-callout:none;transition:transform .09s,background .12s
+}
+#touch-controls .ico{font-size:calc(var(--tap)*.41)}
+#touch-controls .hello{grid-area:1/1;color:var(--ice);border-color:#64ddfb77}
+#tap-boost{grid-area:1/2}
+/* Zip, jump and swing lie along a single thumb path. */
+#tap-zip{grid-area:1/3}
+#tap-evade{position:absolute;right:calc(100% + var(--tap-gap));top:calc(var(--tap) + var(--tap-gap));width:var(--tap);height:var(--tap)}
+#touch-controls .ready{border-color:#91ecff;color:#d7faff;background:linear-gradient(150deg,#14637fcd,#031826c9)}
+#touch-controls .timed{background:#9cf2ff;color:#09223b;border-color:white;text-shadow:none;box-shadow:0 0 10px #53d7f1}
+#touch-controls .miss{border-color:#ffc768}
+#tap-snare{grid-area:2/1}
+#tap-snare.miss .ico{display:none}
+#tap-snare.miss span{max-width:calc(var(--tap)*.8);color:#ffe2ab;text-align:center;line-height:1.1}
+#tap-strike{grid-area:2/2}
+#tap-jump{grid-area:2/3}
+#tap-surge{grid-area:3/1}
+#tap-glide{grid-area:3/2}
+#touch-controls #tap-swing{grid-area:3/3;background:linear-gradient(150deg,#ee153de0,#aa082ba3);transform:scale(1.1)}
+#touch-controls #tap-swing.ready{border-color:#dbfcff;box-shadow:0 0 0 2px #8af0ffad}
+#touch-controls button:active,#touch-controls #tap-swing:active{background:#137798db;transform:scale(.95)}
+body[data-input=touch] #stick:not([hidden]){display:grid;place-items:center}
+#stick,#stick i{border-radius:50%;pointer-events:none;border:1.5px solid #fff8;background:#08152755}
+#stick{position:absolute;transform:translate(-50%,-50%);width:100px;height:100px}
+#stick i{display:block;background:#dfeaff85;width:38px;height:38px;box-shadow:0 2px 8px #0003}
+body[data-input=touch] #bottom-left{width:clamp(76px,min(17vw,18vh),140px);left:var(--side);bottom:var(--bottom)}
+body[data-input=touch] #district-line{margin:6px -18px;font-size:9px}
+body[data-input=touch] #caption{bottom:31%;padding:7px 18px;font-size:13px}
+body[data-input=touch] #silent{bottom:auto;top:calc(var(--top) + 61px)}
+body[data-input=touch] .tabs kbd{display:none}
+@media (max-width:1100px){
+  .brand{font-size:1.25em}
+  .tabs{gap:2.7vw}
+  .tabs nav{gap:1.34vw}
+  #menu .tabs kbd{display:none}
+  #screen article,.sheet{padding:4vh 5vw}
+  #screen .roster{gap:12px 4vw}
+  .manual,.settings,.help-notes{grid-template-columns:1fr 1fr;gap:22px 5vw}
+  #menu .brief h1{font-size:clamp(30px,4.8vw,44px)}
+  .search{margin:14px 14px 7px;padding:9px}
+  #map-finder{width:clamp(268px,32vw,346px)}
+  #map-tools{top:65px}
+  #map-selection{padding:14px 15px;bottom:max(27px,4vh)}
+  #map-metrics{right:10px;font-size:10px}
+  .map-actions{gap:5px}
+  .map-actions button{padding:10px}
+  #task{padding-left:9px;gap:8px}
+  #task-action{max-width:27vw}
+  #vitals-stack{width:clamp(128px,17vw,184px)}
+  #tools,#vitals{gap:9px}
+  #banner{font-size:13px}
+}
+@media (max-width:830px),(max-height:545px){
+  :root{--edge:clamp(13px,min(2.8vw,3.7vh),22px);font-size:14px}
+  #vitals-stack{width:clamp(100px,18vw,150px)}
+  #insignia{width:38px}
+  #top-line{height:18px;gap:5px}
+  #top-line strong{font-size:14px}
+  #health{height:7px}
+  #energy{height:4px}
+  #rank-line{font-size:9px;gap:6px;margin-top:4px}
+  #tools{right:max(13px,env(safe-area-inset-right))}
+  #task-name{font-size:14px}
+  #task-action{font-size:10px;line-height:1.16}
+  #task-icon{font-size:20px}
+  #boss{font-size:13px;min-width:135px;width:26vw}
+  #boss .meter{height:7px}
+  #warning{font-size:12px;top:32%}
+  #banner{font-size:12px;gap:7px;top:max(19%,64px);padding:7px 23px}
+  #streak{top:calc(var(--top) + 49px)}
+  #combo{font-size:26px}
+  #bottom-left{width:clamp(84px,14vw,112px);left:var(--side);bottom:var(--bottom)}
+  #district-line{font-size:9px;margin:3px -15px}
+  #speed{left:calc(var(--side) + 117px);bottom:calc(var(--bottom) + 25px)}
+  #speed strong{font-size:18px}
+  #help-box{bottom:3.5vh;max-width:51vw;font-size:12px}
+  #powers{--size:29px;right:calc(var(--side) + 4px);bottom:calc(var(--bottom) + 29px)}
+  #status{bottom:var(--bottom)}
+  #help-box kbd,#status kbd,#district-line kbd{font-size:10px}
+  #caption{padding:7px 20px;font-size:12px;bottom:16%}
+  #menu .brand{display:none}
+  .tabs{height:50px;gap:9px;padding:4px var(--side);padding-top:max(4px,env(safe-area-inset-top))}
+  .tabs .back{font-size:20px}
+  .tabs nav button{letter-spacing:.01em;padding:5px}
+  #screen article,.sheet{padding:22px var(--side) max(22px,var(--bottom))}
+  .pause-layout,#screen .two{grid-template-columns:1fr 1fr;gap:4vw}
+  #screen .roster{grid-template-columns:40fr 60fr;padding:15px var(--side);gap:10px 3vw}
+  .missions-item,.place,.mission-item{padding:11px 10px;gap:10px}
+  #map-finder{width:245px}
+  #map-tools,#map-top{right:10px}
+  #map-tools button,#map-top{width:34px;height:34px}
+  #map-selection{left:11px;bottom:25px;max-width:calc(100% - 68px);min-width:0;padding:10px 12px}
+  #map-selection .pin-name h2{font-size:18px;margin:3px 0}
+  #menu .pin-name small{font-size:9px}
+  .map-actions{margin-top:8px}
+  .map-actions button{font-size:10px;padding:8px}
+  .search{margin:10px 10px 4px;padding:6px 10px}
+  .search input{width:100%;min-width:0}
+  .map-tabs button,.roster-tabs button{flex:1;padding:.88em .58em;white-space:nowrap;letter-spacing:0}
+  #map-note{font-size:11px;width:72%;left:42%;top:12px}
+  #camera-controls{width:min(304px,calc(100% - var(--side)*2));padding:14px}
+  #camera-toggle{right:calc(var(--side) + 9px);top:calc(var(--top) + 9px)}
+  #menu p{font-size:1rem}
+  #screen .two h1,#menu .brief h1{font-size:30px}
+  .sheet header{margin:0 0 1.5em}
+  #menu h1{font-size:clamp(32px,5vw,49px)}
+  .vertical button{font-size:14px;min-height:37px}
+  .stats{gap:10px}
+  .stats strong{font-size:1.65em}
+  #menu .stats small{font-size:10px}
+}
+@media (max-height:540px){
+  body[data-input=touch] #caption{bottom:15%;max-width:42vw;font-size:11px;left:45%}
+  #race{font-size:18px}
+  #map-top{display:none}
+  #map-tools{top:8px}
+  #map-selection .digits{display:none}
+  #map-selection .pin-name h2{font-size:15px}
+  #map-metrics{gap:6px}
+  #menu .sheet h1{font-size:32px}
+  #load-info{bottom:5%;font-size:11px}
+  #load-info .meter{margin:4px 0}
+  #logotype{margin-top:-8vh}
+  #hud #banner{font-size:11px;max-width:48vw}
+}
+@media (max-width:640px){
+  :root{--edge:14px;font-size:14px}
+  .tabs nav{gap:8px;margin-left:0}
+  .tabs nav button{font-size:11px;padding:6px 2px}
+  .tabs{height:calc(49px + env(safe-area-inset-top))}
+  .pause-layout,#screen .two,.manual,.settings,.help-notes{grid-template-columns:1fr;gap:24px}
+  .side-panel{padding:18px}
+  .control input[type=range]{max-width:38vw}
+  #screen .roster{grid-template-columns:minmax(0,1fr);grid-template-rows:auto minmax(94px,.83fr) minmax(132px,1.3fr);gap:14px}
+  #missions,.brief{padding-right:4px;overscroll-behavior:contain}
+  .brief{border-top:1px solid var(--divider);padding-top:15px}
+  .mission-item{padding:9px}
+  .mission-item strong,.place strong{font-size:14px}
+  .stats{flex-wrap:wrap}
+  #screen .levels{max-height:none}
+  #menu[data-view=map] #screen{flex-direction:column}
+  #region{min-height:0}
+  #map-finder{height:clamp(154px,37%,380px);width:100%;border:0;border-top:1px solid var(--divider)}
+  .search input{font-size:16px}
+  #map-tools{top:8px}
+  #map-tools button{width:37px;height:37px}
+  #map-selection{max-height:calc(100% - 30px);overflow-y:auto}
+  #map-top{display:none}
+  .map-tabs button{padding:.78em}
+  #hud #task-icon,#hud #gain{display:none}
+  #vitals{gap:7px}
+  #vitals-stack{width:clamp(80px,24vw,130px)}
+  #tools{gap:4px}
+  #task{padding:10px 3px;gap:0;max-width:37vw}
+  #task-action{max-width:36vw}
+  #task-name{font-size:12px;line-height:1.1}
+  #insignia{width:33px}
+  #banner{top:calc(var(--top) + 96px);max-width:90%;padding:9px 15px}
+  #boss,#race{top:calc(var(--top) + 59px);width:55vw;font-size:14px}
+  #race{font-size:19px}
+  #warning{max-width:88%;padding:6px 17px}
+  /* Reserve two lines between a caption and the fixed corner controls. */
+  #help-box{bottom:calc(var(--bottom) + 120px);max-width:90vw}
+  #hud #caption{font-size:12px;bottom:max(23vh,calc(var(--bottom) + 169px));max-width:91vw}
+  #load-info{width:87vw}
+  #screen .result .stats{margin:12px 0}
+  #menu .button-row button{padding:11px}
+  #screen .result h1{font-size:34px}
+}
+@media (prefers-reduced-motion:reduce){
+  #menu,#banner,#hud,#loader,#touch-controls button{animation:none;transition:none}
+}
+
+/* Keep traversal and stunts side by side, including a half-screen laptop.
+   Fit the 13-row reference by height before reducing text size. */
+#menu[data-view=controls] #screen{outline:none;scrollbar-color:#78b5d4 #071525}
+#menu[data-view=controls] .sheet{
+  --line-height:clamp(23px,4.77vh,59px);
+  padding:clamp(12px,3vh,56px) max(var(--side),3.7vw)
+}
+#menu[data-view=controls] .sheet header{margin-bottom:clamp(10px,2.4vh,34px);align-items:center}
+#menu[data-view=controls] .sheet h1{font-size:clamp(28px,min(4.5vw,6.8vh),78px)}
+#menu[data-view=controls] :is(.manual,.help-notes){column-gap:2.6vw}
+#menu[data-view=controls] .kicker{margin-bottom:clamp(4px,.9vh,14px)}
+.manual section+section{margin-top:clamp(12px,2.2vh,24px)}
+.manual .binding{font-size:clamp(12px,min(1.14vw,2.35vh),19px);min-height:var(--line-height);padding:2px 0;line-height:1.2}
+.manual .binding kbd{padding:2px 6px;line-height:1.12;font-size:.93em}
+#menu[data-view=controls] .help-notes p{padding-top:clamp(5px,1.4vh,24px);margin:.7vh 0 0;line-height:1.42;font-size:clamp(11px,1vw,17px)}
+@media(min-width:804px){
+  #menu[data-view=controls] :is(.manual,.help-notes){grid-template-columns:repeat(3,minmax(0,1fr))}
+  /* Give the Combat heading one row so all three columns end together. */
+  .manual section+section{margin-top:0}
+  #menu[data-view=controls] section+section .kicker{margin:0;line-height:var(--line-height)}
+}
+@media(max-width:1100px){
+  #menu[data-view=controls] .sheet{padding-inline:var(--side)}
+  #menu[data-view=controls] .roster-tabs button{padding:.72em 1em}
+}
+@media(max-height:545px) and (min-width:804px), (max-height:460px){
+  #menu[data-view=controls] .sheet{--line-height:clamp(20px,4.55vh,22px);padding-block:8px}
+  #menu[data-view=controls] .sheet header{margin-bottom:6px}
+  .manual .binding{padding:1px 0}
+  .manual .binding kbd{padding:1px 5px}
+}
+@media(max-width:640px){
+  #menu[data-view=controls] .sheet{--line-height:clamp(27px,4vh,37px)}
+  #menu[data-view=controls] .roster-tabs button{padding:.68em .65em}
+  #menu[data-view=controls] .help-notes{row-gap:8px}
+}
+
+/* Leave the centre for flight coaching on smaller keyboard screens. */
+#prompt .move-hint{display:inline-block;white-space:nowrap}
+@media(max-width:803px){
+  #prompt .move-hint{line-height:1.8}
+}
+@media(min-width:641px) and (max-width:904px){
+  #speed{left:calc(var(--side) + clamp(84px,14vw,112px) + 6px);padding:2px 5px;gap:4px}
+  #speed span{font-size:9px}
+  #help-box{max-width:clamp(264px,calc(100vw - 396px),51vw)}
+  #prompt{padding-inline:1.5em}
+}
+@media(max-width:640px){
+  #speed{left:calc(var(--side) + 97px);padding:2px 5px;gap:4px}
+  #speed span{font-size:9px}
+}
+
+@media(min-width:548px) and (max-width:640px){
+  #menu[data-view=controls] .sheet{--line-height:clamp(22px,5vh,36px)}
+  #menu[data-view=controls] :is(.manual,.help-notes){grid-template-columns:repeat(2,minmax(0,1fr))}
+  #help-box{bottom:5vh;max-width:max(248px,calc(100vw - 324px))}
+  #prompt{padding-inline:.8em}
+  #speed{left:var(--side);bottom:calc(var(--bottom) + 116px)}
+  #speed strong{font-size:16px}
+}
+
+.manual-links{display:none}
+@media(max-width:547px){
+  .manual-links{display:flex;justify-content:space-between;position:sticky;top:0;background:#102337;z-index:1;border-block:1px solid var(--divider);margin-bottom:14px}
+  .manual-links button{padding:10px 3px;font-size:clamp(11px,3vw,13px);font-weight:800;color:var(--ice)}
+  .manual-links button:active,.manual-links button:hover{background:#214158;color:white}
+  .manual section{scroll-margin-top:46px}
+}
+@media(max-width:384px){
+  #menu[data-view=controls] .tabs{height:calc(67px + env(safe-area-inset-top))}
+  #menu[data-view=controls] .tabs nav{display:grid;grid-template-columns:repeat(3,1fr);gap:0 4px;flex:auto}
+  #menu[data-view=controls] .tabs nav button{justify-content:center}
+  #menu[data-view=controls] .sheet h1{font-size:22px}
+  #menu[data-view=controls] .roster-tabs button{font-size:10px;padding-inline:6px}
+}

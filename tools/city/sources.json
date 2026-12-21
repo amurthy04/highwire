@@ -1,0 +1,298 @@
+{
+  "brick_wall_001": {
+    "size": 574381,
+    "md5": "955d2d4500eb549be0f2873305782798",
+    "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/brick_wall_001/brick_wall_001_diffuse_1k.jpg",
+    "name": "Brick Wall 001",
+    "authors": {
+      "Rob Tuytel": "Processing",
+      "Dimitrios Savva": "Photography"
+    },
+    "sha256": "6a1233ec0186703de830354d89f122991e61e67fb67e0846c7eaf6c5aefea902"
+  },
+  "brick_wall_10": {
+    "size": 772402,
+    "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/brick_wall_10/brick_wall_10_diff_1k.jpg",
+    "md5": "31bed4677b97c5feb8773a9198e6aa25",
+    "name": "Brick Wall 10",
+    "authors": {
+      "Dimitrios Savva": "All"
+    },
+    "sha256": "6acfca2cecd9861f0531b7bc2179c8ca74c9f8535f53166de676af40f2e8f6df"
+  },
+  "factory_brick": {
+    "size": 1018112,
+    "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/factory_brick/factory_brick_diff_1k.jpg",
+    "md5": "bc502c7667ac15f641c57e18bd725cce",
+    "name": "Factory Brick",
+    "authors": {
+      "Rob Tuytel": "All"
+    },
+    "sha256": "3de1dbf92a786ce7785bac87447961f496404cb4f76dc80510f6e967e6577e6a"
+  },
+  "white_bricks": {
+    "size": 888460,
+    "md5": "91e7d4f4f1a62e8a5d53aae6e09197b1",
+    "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/white_bricks/white_bricks_diff_1k.jpg",
+    "name": "White Bricks",
+    "authors": {
+      "Rob Tuytel": "All"
+    },
+    "sha256": "a1483d99ea1ca6e23adce0ba4ad1a1ba0e586e76cafd1979c826424916cb03c4"
+  },
+  "sandstone_blocks_05": {
+    "size": 635678,
+    "md5": "2c3651fdf1071d7b60d82f0e86953968",
+    "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/sandstone_blocks_05/sandstone_blocks_05_diff_1k.jpg",
+    "name": "Sandstone Blocks 05",
+    "authors": {
+      "Rob Tuytel": "All"
+    },
+    "sha256": "d17c322d9e793ab9fc198948a34f2632595560471ff8714f2b0e052bc75c9ee3"
+  },
+  "concrete_tile_facade": {
+    "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/concrete_tile_facade/concrete_tile_facade_diff_1k.jpg",
+    "md5": "73a90c8d921e477164100855aad21bc6",
+    "size": 625160,
+    "name": "Concrete Tile Facade",
+    "authors": {
+      "Charlotte Baglioni": "All"
+    },
+    "sha256": "5ee9dbcaf3351b3d8193a5bd9e024adb484a078a60acf90eb240f7aaae1b53cd"
+  },
+  "concrete_floor_worn_001": {
+    "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/concrete_floor_worn_001/concrete_floor_worn_001_diff_1k.jpg",
+    "size": 118806,
+    "md5": "e35597cca586150b1ab2aa9a331a39c5",
+    "name": "Concrete Floor Worn 001",
+    "authors": {
+      "Dimitrios Savva": "Photography",
+      "Rico Cilliers": "Processing"
+    },
+    "sha256": "6e40c0fc908f4d66431836f5abe203f3a4eb064e88824378a91a46a26e2f464c"
+  },
+  "rough_concrete": {
+    "size": 1042065,
+    "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/rough_concrete/rough_concrete_diff_1k.jpg",
+    "md5": "82909f2db1e0453500703ae54e806f5c",
+    "name": "Rough Concrete",
+    "authors": {
+      "Dimitrios Savva": "All"
+    },
+    "sha256": "dd7fc03e152eb8c2fd511248aa2e9bf7428a645bd0e0b74ac1d887ad136cb0bc"
+  },
+  "grey_roof_01": {
+    "size": 419760,
+    "md5": "f58db8b990cc7ad0405ad86d6427b923",
+    "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/grey_roof_01/grey_roof_01_diff_1k.jpg",
+    "name": "Grey Roof 01",
+    "authors": {
+      "Rob Tuytel": "All"
+    },
+    "sha256": "d988fc8e8dcf3d817d15d84e1cb1d9131095184c74c5f7b18b6491103489c2bd"
+  },
+  "tarred_gravel": {
+    "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/tarred_gravel/tarred_gravel_diff_1k.jpg",
+    "md5": "d7b12ce931d0d7b7ecafffbf0a2d0574",
+    "size": 729189,
+    "name": "Tarred Gravel",
+    "authors": {
+      "Dimitrios Savva": "All"
+    },
+    "sha256": "7b866b32d73f74f2e493f98828391587aed5b2cd24c47619ce7188b40079e627"
+  },
+  "weathered_plank_siding": {
+    "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/weathered_plank_siding/weathered_plank_siding_diff_1k.jpg",
+    "md5": "90f818fd61602ac7268ee89857e77396",
+    "size": 567956,
+    "name": "Weathered Plank Siding",
+    "authors": {
+      "Dimitrios Savva": "All"
+    },
+    "sha256": "dad0442114f1efd9a25195f2e2ac480693c2a6199f3987f4cfac4002b2820fbd"
+  },
+  "metal_plate_02": {
+    "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/metal_plate_02/metal_plate_02_diff_1k.jpg",
+    "md5": "531b7e067dc537e0b3c7962175e04ffd",
+    "size": 625917,
+    "name": "Metal Plate 02",
+    "authors": {
+      "Rob Tuytel": "All"
+    },
+    "sha256": "6e80877d0e9d5973d96298c6091df7ace906b0a6760afc4f3592e4855f3f1d4c"
+  },
+  "red_slate_roof_tiles_01": {
+    "size": 449249,
+    "md5": "1ada0f4a963bd0ee50ead2089494707c",
+    "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/red_slate_roof_tiles_01/red_slate_roof_tiles_01_diff_1k.jpg",
+    "name": "Red Slate Roof Tiles 01",
+    "authors": {
+      "Rob Tuytel": "All"
+    },
+    "sha256": "7e30309de4bebe242b4ce9f5d0505af632caa75dcf7f2e5a53180926130f149b"
+  },
+  "hotel_room": {
+    "size": 1572830,
+    "md5": "48b3c2fb3896ead69f570d4e60316ff5",
+    "url": "https://dl.polyhaven.org/file/ph-assets/HDRIs/hdr/1k/hotel_room_1k.hdr",
+    "name": "Hotel Room",
+    "authors": {
+      "Greg Zaal": "All"
+    },
+    "sha256": "a9cbe87f526df3a70041edcdbef86c95dda1cde961c5c69b1c84633d2f703fa7"
+  },
+  "photo_studio_loft_hall": {
+    "url": "https://dl.polyhaven.org/file/ph-assets/HDRIs/hdr/1k/photo_studio_loft_hall_1k.hdr",
+    "size": 1640243,
+    "md5": "bc32a903ad3ac00bfcea0ec815ef4cea",
+    "name": "Photo Studio Loft Hall",
+    "authors": {
+      "Sergej Majboroda": "All"
+    },
+    "sha256": "2243ac7b3418e0f4ade3a39ebf29856e6c581134ce8e557d9e6464ff15459513"
+  },
+  "lythwood_lounge": {
+    "size": 1538903,
+    "md5": "32fe358aa620f9ae759f05ea55d79b83",
+    "url": "https://dl.polyhaven.org/file/ph-assets/HDRIs/hdr/1k/lythwood_lounge_1k.hdr",
+    "name": "Lythwood Lounge",
+    "authors": {
+      "Greg Zaal": "All"
+    },
+    "sha256": "7de73ed75fbd52179152230198b3fb18bf8c36993b5608b724e899c426e53f78"
+  },
+  "poly_haven_studio": {
+    "url": "https://dl.polyhaven.org/file/ph-assets/HDRIs/hdr/1k/poly_haven_studio_1k.hdr",
+    "size": 1682195,
+    "md5": "a1065f613cb6e0388d82a99dcee23d3b",
+    "name": "Poly Haven Studio",
+    "authors": {
+      "Greg Zaal": "All"
+    },
+    "sha256": "dfc8505761018d644997a803f332339328af2b53e82023fb3bec37cefdf43b83"
+  },
+  "newman_lobby": {
+    "url": "https://dl.polyhaven.org/file/ph-assets/HDRIs/hdr/1k/newman_lobby_1k.hdr",
+    "md5": "093008edb2f1031d68508f6589fc4c39",
+    "size": 1534472,
+    "name": "Newman Lobby",
+    "authors": {
+      "Savva Zakharov": "All"
+    },
+    "sha256": "4bf7bca622fe840866fef6fb66578bd62dae054d1e9ef5bfb5a389554ae758e2"
+  },
+  "unfinished_office_night": {
+    "size": 1417086,
+    "url": "https://dl.polyhaven.org/file/ph-assets/HDRIs/hdr/1k/unfinished_office_night_1k.hdr",
+    "md5": "8bfa3cc1a920d71a40d8d2837d7bfbd0",
+    "name": "Unfinished Office Night",
+    "authors": {
+      "Sergej Majboroda": "All"
+    },
+    "sha256": "105cffc93bfd78589757875f3b15aaabde608c1ef58844acf787847dbcebc562"
+  },
+  "warm_restaurant_night": {
+    "size": 1454358,
+    "url": "https://dl.polyhaven.org/file/ph-assets/HDRIs/hdr/1k/warm_restaurant_night_1k.hdr",
+    "md5": "484f0fe0ce07ae50b9374e0481c617ca",
+    "name": "Warm Restaurant Night",
+    "authors": {
+      "Greg Zaal": "Photography",
+      "Jarod Guest": "Processing"
+    },
+    "sha256": "a2100b4a4be021707604e7e839833c7ce9e77d6bf23243b2e85c0ef13ef3230f"
+  },
+  "reading_room": {
+    "size": 1624482,
+    "url": "https://dl.polyhaven.org/file/ph-assets/HDRIs/hdr/1k/reading_room_1k.hdr",
+    "md5": "26f7c1c371810a2795349d0588486a65",
+    "name": "Reading Room",
+    "authors": {
+      "Greg Zaal": "All"
+    },
+    "sha256": "a258676673c09f07e26f4a62ff6695d2424b9bd33606feaca21cd4135c62f8d3"
+  },
+  "modern_buildings": {
+    "size": 6356062,
+    "md5": "ff4c694bd73a78671fd9bc8e2b411954",
+    "url": "https://dl.polyhaven.org/file/ph-assets/HDRIs/hdr/2k/modern_buildings_2k.hdr",
+    "name": "Modern Buildings",
+    "authors": {
+      "Greg Zaal": "All"
+    },
+    "sha256": "bdcd68558e138d5c3071dc0f565ad75b33953f589ff74a21d4ea5d8d9c15d87d"
+  },
+  "homecoming_center_rooftop": {
+    "url": "https://dl.polyhaven.org/file/ph-assets/HDRIs/hdr/2k/homecoming_center_rooftop_2k.hdr",
+    "md5": "3981bb92752efb68e5001ce8f61326f0",
+    "size": 6193877,
+    "name": "Homecoming Center Rooftop",
+    "authors": {
+      "Dario Barresi": "All"
+    },
+    "sha256": "7c8ec0494b6fd21cd638673cdce72fd7d23d0e30c34b98f5d0ce4b3213f3b04b"
+  },
+  "canary_wharf": {
+    "url": "https://dl.polyhaven.org/file/ph-assets/HDRIs/hdr/2k/canary_wharf_2k.hdr",
+    "size": 6595538,
+    "md5": "071c7e1b84ce2cea10173f12571cf1b9",
+    "name": "Canary Wharf",
+    "authors": {
+      "Andreas Mischok": "All"
+    },
+    "sha256": "b233ba7f20908320aa4b864655907385902504bdae15d2c09871179f9fa78703"
+  },
+  "sunset_jhbcentral": {
+    "url": "https://dl.polyhaven.org/file/ph-assets/HDRIs/hdr/2k/sunset_jhbcentral_2k.hdr",
+    "size": 6099369,
+    "md5": "0bce4fab7ab46f2db6846ee013cb54fc",
+    "name": "Joburg Central Sunset",
+    "authors": {
+      "Greg Zaal": "Processing",
+      "Dimitrios Savva": "Photography"
+    },
+    "sha256": "d906ad6158a3bb9571ec82d238cdad7390211040aea506b3670b52475ad69737"
+  },
+  "concrete_wall_003": {
+    "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/concrete_wall_003/concrete_wall_003_diff_1k.jpg",
+    "size": 264756,
+    "md5": "1277cc6bcfc8e4f074f9852fbf19b2d3",
+    "name": "Concrete Wall 003",
+    "authors": {
+      "Dimitrios Savva": "Photography",
+      "Rico Cilliers": "Processing"
+    },
+    "sha256": "7d1d4b9f5ed1aa3e6385ef3232e26e123a3dac5f364e44f9f34784e39bf8d6bb"
+  },
+  "worn_cracked_plaster": {
+    "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/worn_cracked_plaster/worn_cracked_plaster_diff_1k.jpg",
+    "md5": "a6e8eb24757a7a86ee9ca00bba2f4502",
+    "size": 904928,
+    "name": "Worn Cracked Plaster",
+    "authors": {
+      "Amal Kumar": "All"
+    },
+    "sha256": "fdef86634dab6bd4ce9c9a45c0fd08bc4eb34beb06f066ea792535f839af9773"
+  },
+  "rust_coarse_01": {
+    "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/rust_coarse_01/rust_coarse_01_diff_1k.jpg",
+    "size": 845196,
+    "md5": "c2d2facc7184f216d15a8f9957d3aa4c",
+    "name": "Rust Coarse 01",
+    "authors": {
+      "Dimitrios Savva": "Photography",
+      "Rico Cilliers": "Processing"
+    },
+    "sha256": "369f69eb86a7dcc4e5b6e30b1f3a4da5ce6ba50cf417de937efb4f09101f88d4"
+  },
+  "concrete_moss": {
+    "size": 697265,
+    "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/concrete_moss/concrete_moss_diff_1k.jpg",
+    "md5": "7a867685b1d14b65020884573ae43dc4",
+    "name": "Concrete Moss",
+    "authors": {
+      "Rob Tuytel": "All"
+    },
+    "sha256": "7a3f88bcdf20c2b6b1851549594611c0c24677d4f42c669a21d4367b8f5aeacc"
+  }
+}

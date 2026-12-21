@@ -1,0 +1,134 @@
+[
+  {
+    "id": "midtown",
+    "x": 0,
+    "z": -576,
+    "datum": 0,
+    "features": 29416,
+    "directions": 256,
+    "rings": 182,
+    "full": "eea717e2dafc59655b5db70c5c41b1d519dc7da1cd08989981e761d56914aae9",
+    "lite": "91d31248562594cc5553f8c9ad7cf1413ce8ba74629ac97e7f3e7cc11a60c858"
+  },
+  {
+    "id": "princeton",
+    "x": -56856,
+    "z": 44408,
+    "datum": 20,
+    "features": 4642,
+    "directions": 512,
+    "rings": 246,
+    "lite": "005f3cafd54c113022772c147b8b41f910febb1aa68f29dac8a45b50741e2263",
+    "full": "27f152b920d9a10e1a750c1ee9087afe8a689437bce3336e8424cc6020e8af96"
+  },
+  {
+    "id": "cornell",
+    "x": -210944,
+    "z": -188796,
+    "datum": 104,
+    "features": 5666,
+    "directions": 512,
+    "rings": 246,
+    "lite": "3cb0ceab7340abc7313bdc63b885b54abf10d871c178e3697999d9b27af889c5",
+    "full": "8cf493ae36c7e0df09263e8a81c96d181e62a6f778e6092a898bbd594dbaaf95"
+  },
+  {
+    "id": "columbia",
+    "x": 2024,
+    "z": -6620,
+    "datum": 0,
+    "features": 12768,
+    "directions": 512,
+    "rings": 246,
+    "lite": "9c9cea2ea4a8ea222acc53b3338aa727af93c4c397a3c45db4aa91015f6838d9",
+    "full": "61d08150566a2d051fa5907a9ad5654208e6d36181340d46fa39da3d4282df4a"
+  },
+  {
+    "id": "village",
+    "x": -940,
+    "z": 1872,
+    "datum": 0,
+    "features": 28794,
+    "directions": 512,
+    "rings": 246,
+    "lite": "aa3d8735ee8373675c768bc7deb0a7a016f7d10f5a44ba92d73033e546260dad",
+    "full": "f21efb7ed2e8796c9ad97faada25739d2c620ac3a2377c8b56a069763ff0aabe"
+  },
+  {
+    "id": "financial",
+    "x": -2416,
+    "z": 3920,
+    "datum": 0,
+    "features": 9922,
+    "directions": 512,
+    "rings": 246,
+    "lite": "2daa48fccc16f0a4449351796eb864b8df8f472504fb120f37c4199a696e46e1",
+    "full": "79a80fb398481baafe392e920c4f43329b950190af021a6f83145d0a130bf263"
+  },
+  {
+    "id": "brooklyn",
+    "x": -368,
+    "z": 3920,
+    "datum": 0,
+    "features": 15387,
+    "directions": 512,
+    "rings": 246,
+    "lite": "0d9707d10de2b30f242dc054dd53244ac42f2023a720e6014b63fbfbc874d348",
+    "full": "a55faff55f48e03601f96574178b63faa040edf340fbf965b7ea6f401d747202"
+  },
+  {
+    "id": "jersey",
+    "x": -4464,
+    "z": 3248,
+    "datum": 0,
+    "features": 4138,
+    "directions": 512,
+    "rings": 246,
+    "lite": "11f86d151225a20237f87b0d06dc7771820598561059b9448ca48b1d2a2f45d9",
+    "full": "62593faa2d3c98767a35a54d819354adc044df6634939d2f4fd5dc86be56b994"
+  },
+  {
+    "id": "newark",
+    "x": -15172,
+    "z": 1488,
+    "datum": 0,
+    "features": 9397,
+    "directions": 512,
+    "rings": 246,
+    "lite": "8ec21be92fba28dee4f407e1c1a78a9fc581bff07199fbd1554ee0d29715d4ec",
+    "full": "c8f9e063049e09ce1dd823f0348e2f28f099abb8688a8bcd08a9ea1e56e70712"
+  },
+  {
+    "id": "montclair",
+    "x": -19408,
+    "z": -7264,
+    "datum": 24,
+    "features": 6587,
+    "directions": 512,
+    "rings": 246,
+    "lite": "a5a056e660ce55a2e38eeac7f2855478ca84af3ce6b77ceac04e52042044b187",
+    "full": "025dc1dbbbd0d39aea79f69e83c4211e5f2319d1696a1b014252d5a7809d300f"
+  },
+  {
+    "id": "harlem",
+    "x": 3056,
+    "z": -8668,
+    "datum": 0,
+    "features": 9752,
+    "directions": 512,
+    "rings": 246,
+    "lite": "b2ac5b2155c814e6414833cc0bacf0541acce7179e886604cd3e21bd8a9c3807",
+    "full": "7ae064484bdb6f9e0f93a47cece661b343c311275e8dbf055ac0c38608978d8c"
+  },
+  {
+    "id": "liberty",
+    "x": -5580,
+    "z": 5296,
+    "datum": 0,
+    "features": 1458,
+    "directions": 512,
+    "rings": 246,
+    "lite": "f695a5dadadc79873346ee3659b4d570ab0b4ac36192d0d255056d7028664b2a",
+    "full": "5ec510ee987b8f2f835609933f4cfbb5fb224f785668a00641b4d0fee5dece01"
+  }
+]

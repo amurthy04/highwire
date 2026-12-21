@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover,maximum-scale=1,user-scalable=no">
+<meta name="theme-color" content="#090e19">
+<title>Spider-Man · Highwire</title>
+<link rel="icon" href="/icon.svg">
+<link rel="preload" href="/fonts/ExtraBoldItalic.woff" as="font" type="font/woff" crossorigin>
+<link rel="stylesheet" href="/src/ui/app.css">
+</head>
+<body>
+<canvas id="game" aria-label="Highwire. Third-person action game. Hold Shift to swing. Press H for controls." tabindex="0"></canvas>
+<main id="hud" hidden></main>
+<div id="stick" hidden><i></i></div>
+<aside id="menu" hidden></aside>
+<section id="loader">
+  <div class="load-art"></div>
+  <div id="logotype"><small>SPIDER-MAN</small><strong>HIGHWIRE</strong></div>
+  <div id="load-info"><div class="line"><strong id="load-location">MANHATTAN</strong><span id="load-progress">0%</span></div>
+   <div class="meter"><i id="load-bar"></i></div>
+   <div id="load-status">Preparing the city</div>
+   <button class="primary" id="retry" hidden>Retry</button>
+   <button id="lighter" hidden>Use performance mode</button>
+  </div>
+</section>
+<noscript>This game needs JavaScript and WebGL 2.</noscript>
+<script type="module" src="/src/main.ts"></script>
+</body></html>

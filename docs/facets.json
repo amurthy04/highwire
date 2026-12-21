@@ -1,0 +1,10 @@
+{
+  "samples": 21233664,
+  "min": 104,
+  "mean": 244.2855144076877,
+  "max": 255,
+  "cpuSamples": 512,
+  "maxDifference": 0,
+  "rawSHA256": "05c01a5cd202c20698b8cb7cec5fc5889c6ef7cf559c571914a5e7e72206bd7a",
+  "packedSHA256": "72a9c0ed60bcee9eaf0d70554616d91d454198ca453c4432f4fa906ff4f2ccdc"
+}

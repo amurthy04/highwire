@@ -1,0 +1,158 @@
+{
+  "midtown": {
+    "sha256": "1580a52f62791dca4440f2f615d61dbb114511b090d8ee92285e5940bd285dae",
+    "raw": "0a2f687eeabc54afcc95aa0ba434dbc1d5e88167833c5d18f2f39766e6bf7991",
+    "valid": 1104754,
+    "cpuSamples": 32,
+    "maxCodeDifference": 0,
+    "meanCodeDifference": 0.0,
+    "meanLinearRGB": [
+      0.01810014620423317,
+      0.02004075236618519,
+      0.023738550022244453
+    ]
+  },
+  "princeton": {
+    "sha256": "ad03379e3b3f5b9bc0dbadf76684513a866c60453982049fce24371d86f62e8d",
+    "raw": "0393e974369fec1b7cb17c8882042fe7d2a698b6c1ba744ddd434e8197e57722",
+    "valid": 1155441,
+    "cpuSamples": 32,
+    "maxCodeDifference": 0,
+    "meanCodeDifference": 0.0,
+    "meanLinearRGB": [
+      0.022508256137371063,
+      0.026182489469647408,
+      0.03171737864613533
+    ]
+  },
+  "cornell": {
+    "sha256": "a22e7c4024f88a8042cd02264918bc6b374236b8868591bd94335a914b05075a",
+    "raw": "50ef927c13deb5ac06b6740ccae6f4bdde1844824995fda0c5af310555168fc8",
+    "valid": 595861,
+    "cpuSamples": 32,
+    "maxCodeDifference": 0,
+    "meanCodeDifference": 0.0,
+    "meanLinearRGB": [
+      0.024437222629785538,
+      0.027868928387761116,
+      0.033543311059474945
+    ]
+  },
+  "columbia": {
+    "sha256": "3d6c7289b6309d554faaff61aa44f7ac55652eaeadd305fe0845b9e95ae26baa",
+    "raw": "b906f624175e9d603d3622afe51ff1e8329d65d899aba2de2d47a31f55aab1e4",
+    "valid": 1281550,
+    "cpuSamples": 32,
+    "maxCodeDifference": 0,
+    "meanCodeDifference": 0.0,
+    "meanLinearRGB": [
+      0.021511564031243324,
+      0.0239724013954401,
+      0.028523456305265427
+    ]
+  },
+  "village": {
+    "sha256": "75691c0a9bfeb26f192925dbd1e388e7457e22a806162edd5bf74b45b20584ca",
+    "raw": "f0792fb106db4b1f054450870b9bff9bff98b21dcd48b081e04bd917ae66ecbb",
+    "valid": 1290033,
+    "cpuSamples": 32,
+    "maxCodeDifference": 0,
+    "meanCodeDifference": 0.0,
+    "meanLinearRGB": [
+      0.021811487153172493,
+      0.02255791425704956,
+      0.025799255818128586
+    ]
+  },
+  "financial": {
+    "sha256": "9a1a2e2198fab1743a7c0df8296b8669c6d9dfa40fdf2b3c48aa8dab024b3f8d",
+    "raw": "2ace32d179cfaf284a8de47049c0617479e16b314900d76afc7c1dc96838c543",
+    "valid": 1371649,
+    "cpuSamples": 32,
+    "maxCodeDifference": 0,
+    "meanCodeDifference": 0.0,
+    "meanLinearRGB": [
+      0.019346024841070175,
+      0.02282625436782837,
+      0.027940966188907623
+    ]
+  },
+  "brooklyn": {
+    "sha256": "7132e12173953bec77c71094efd0950eac1fc1a4a9ea12ccbe436905e2ac8041",
+    "raw": "aff709a0eb88e80b822845a0dc732c743924255cf51356bce5ee82941b591f22",
+    "valid": 1399426,
+    "cpuSamples": 32,
+    "maxCodeDifference": 0,
+    "meanCodeDifference": 0.0,
+    "meanLinearRGB": [
+      0.021523436531424522,
+      0.023349570110440254,
+      0.02765868604183197
+    ]
+  },
+  "jersey": {
+    "sha256": "157bfc701d396aeb5a57b79da588739f2992afb4b3e71ba920525e2be2b7771c",
+    "raw": "3c40125810d2979b568f88c3fb6fa73cae6170c77d5c8f989d7ff6d1b55da521",
+    "valid": 1453940,
+    "cpuSamples": 32,
+    "maxCodeDifference": 0,
+    "meanCodeDifference": 0.0,
+    "meanLinearRGB": [
+      0.021300891414284706,
+      0.025001507252454758,
+      0.030809368938207626
+    ]
+  },
+  "newark": {
+    "sha256": "9d6faa619476745939989edc7a48c2106a76c2bc1c16e7daa502b25f6e811713",
+    "raw": "e1dda572ba8098f335d4a03d611a8a409997977bb319bcbe4ecfde502411c5ff",
+    "valid": 1407889,
+    "cpuSamples": 32,
+    "maxCodeDifference": 0,
+    "meanCodeDifference": 0.0,
+    "meanLinearRGB": [
+      0.022971797734498978,
+      0.02631385810673237,
+      0.0320516861975193
+    ]
+  },
+  "montclair": {
+    "sha256": "a7967036cc8de329278b530dfcfbd6a3d46851c2c2d79d706381b3795ccd6ce9",
+    "raw": "76f874b664394c89fc42a2db9838b9e174459b8de1379af372421741043c7906",
+    "valid": 870420,
+    "cpuSamples": 32,
+    "maxCodeDifference": 0,
+    "meanCodeDifference": 0.0,
+    "meanLinearRGB": [
+      0.023838747292757034,
+      0.027376564219594002,
+      0.03309496492147446
+    ]
+  },
+  "harlem": {
+    "sha256": "099b4e1ca629aa34a954d791d0c22aff5febb80daacb2f746ad644e1d988b32e",
+    "raw": "7d56f519132e7a43b8c5bbf8ed31bf456b01b03c05cccf8a43a2fa628f09e923",
+    "valid": 1276393,
+    "cpuSamples": 32,
+    "maxCodeDifference": 0,
+    "meanCodeDifference": 0.0,
+    "meanLinearRGB": [
+      0.021521836519241333,
+      0.02403557486832142,
+      0.028811490163207054
+    ]
+  },
+  "liberty": {
+    "sha256": "fafd2819c127fd6f134161cabdd81e966399f26c81c52b478fe0418aeedd4119",
+    "raw": "a067dac7eb393c6606805146b5874ab093f04c08afb9500b36a839e2e5d78a89",
+    "valid": 1516321,
+    "cpuSamples": 32,
+    "maxCodeDifference": 0,
+    "meanCodeDifference": 0.0,
+    "meanLinearRGB": [
+      0.020794939249753952,
+      0.025322413071990013,
+      0.03156711906194687
+    ]
+  }
+}

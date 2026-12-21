@@ -1,0 +1,57 @@
+HIGHWIRE   /   APPLE SILICON
+
+Extract the ZIP in Finder and double-click Highwire inside the Highwire folder.
+Use macOS 13 or later and a current browser with WebGL 2 and graphics
+acceleration. The game opens in Chrome when installed, otherwise Safari.
+It runs offline and requires no account.
+
+Your first swing
+
+Face the avenue and hold W + Shift. Keep Shift down to chain swings.
+Steer with WASD and look around with the mouse or arrow keys. Release Shift
+on the way up to coast, or press Space to kick off the web. Watch for
+Kick now near the bottom. Kick as you start rising to gain height. If
+you are already coasting with Shift down, Space requests an early catch.
+
+  • Hold Shift + G to reel in. To invert, tap T before the bottom of the
+    swing while holding both keys. Release G to straighten up. If you have
+    room below, hold S on the web to let out more line.
+  • On a regular swing, keep holding Shift and tap E to switch webs.
+    In combat, E snares an enemy instead.
+  • Aim at a ledge or lamp and tap Z. Press Space as you approach to launch.
+  • Press A + X or D + X to dodge sideways. In free air, hold G to glide.
+
+Press M for the map, J for missions, H for controls and Esc to pause.
+
+Close all game tabs to quit. The launcher stops about five seconds later.
+If the address is busy, close the earlier Highwire tabs or stop the older
+Terminal launcher. Wait five seconds before opening this copy.
+
+Keep your progress
+
+Use the same browser profile at http://127.0.0.1:49271/ each time.
+Before switching browsers, profiles or computers, choose Esc → Settings →
+Export save and keep the downloaded file. In the new browser, choose
+Esc → Settings → Load save and select that file. You'll be asked before
+progress is replaced. Your current display and sound choices are kept.
+Private browsing or clearing site data can erase local progress.
+
+If macOS blocks the app
+
+This build has no Apple Developer ID signature or notarization. Keep your Mac's
+security settings enabled. You can run the included web version with Node.js
+20 or later from a trusted installation. In Terminal, type cd followed by a
+space, drag the extracted Highwire folder into the window, then press Return.
+Run this command from that folder.
+
+HOST=127.0.0.1 PORT=49271 node Highwire.app/Contents/Resources/server.mjs
+
+Open http://127.0.0.1:49271/ in your usual browser profile. Leave Terminal
+open while playing. Press Control-C there to stop the Node server.
+
+Credits
+
+See http://127.0.0.1:49271/credits.txt and /geo/credits.txt while playing.
+For the full offline credits and map data, choose Show Package Contents in
+Finder, then open Contents/Resources/public. The launcher license is in
+Contents/Resources/Go-LICENSE.txt.
