@@ -1,0 +1,91 @@
+HIGHWIRE • New York and New Jersey geographic data
+
+© OpenStreetMap contributors
+https://www.openstreetmap.org/copyright
+
+OpenStreetMap geometry and names are used under the Open Database License
+(ODbL) 1.0. The combined geographic database in this directory is available
+under the same license. These terms apply to the geographic database.
+https://opendatacommons.org/licenses/odbl/1-0/
+https://opendatacommons.org/licenses/dbcl/1-0/
+
+Geofabrik supplied New York and New Jersey extracts dated 16 December 2026.
+https://download.geofabrik.de/north-america/us/new-york.html
+https://download.geofabrik.de/north-america/us/new-jersey.html
+OpenStreetMap coastline and estuary water polygons were processed by
+osmdata.openstreetmap.de from 15 December 2026 data.
+https://osmdata.openstreetmap.de/data/water-polygons.html
+
+The downloadable geographic database comprises index.bin, the d/ and s/
+region files and the places.bin and streets.bin gazetteers alongside this
+notice. The source package includes the offline preparation code, format
+reader and notes in tools/geo/. The map/ atlas contains raster views.
+
+Additional sources
+
+• City of New York, Office of Technology and Innovation, BUILDING.
+  https://data.cityofnewyork.us/d/5zhs-2jue
+  The City publishes photogrammetric and manually digitized outlines, roof
+  elevations above ground and construction years derived from aerial imagery
+  and municipal records. Heights in U.S. customary units were converted to
+  metres. Some detailed OSM building sections replace outline volumes.
+  https://github.com/CityOfNewYork/nyc-geo-metadata/blob/master/Metadata/Metadata_BuildingFootprints.md
+
+• New York City Department of Parks & Recreation, Forestry Tree Points.
+  https://data.cityofnewyork.us/d/hn5i-inap
+  Only active full-tree locations were extracted. Both New York City
+  datasets were retrieved on 17 December 2026 through NYC Open Data.
+  https://opendata.cityofnewyork.us/overview/#termsofuse
+
+• Microsoft Global ML Building Footprints, 3 February 2026 release,
+  derived from overhead imagery. Image-based heights are estimates.
+  https://github.com/microsoft/GlobalMLBuildingFootprints
+  https://minedbuildings.z5.web.core.windows.net/global-buildings/dataset-links.csv
+  Provided under the Community Data License Agreement – Permissive, Version
+  2.0, reproduced below.
+
+• U.S. Geological Survey, 3D Elevation Program (3DEP), public airborne
+  LiDAR elevation returns in selected districts. Roof planes were fitted
+  to the point data and referenced to local classified ground returns.
+  https://www.usgs.gov/3d-elevation-program
+  https://registry.opendata.aws/usgs-lidar/
+  https://apps.nationalmap.gov/downloader/
+
+• U.S. Census Bureau, TIGER/Line 2025 PLACE and COUSUB boundaries for
+  street and place locality labels. Cartographic Boundary Files, 2025,
+  states at 1:500,000 for regional context.
+  https://www.census.gov/geographies/mapping-files/time-series/geo/tiger-line-file.html
+  https://www.census.gov/geographies/mapping-files/time-series/geo/cartographic-boundary.html
+
+• Made with Natural Earth. Land and lake outlines at 1:10 million provide
+  geographic context beyond the playable region. Public domain.
+  https://www.naturalearthdata.com/
+
+Scope and accuracy
+
+Each source has different observation dates and coverage. The game combines
+mapped footprints, surveyed outlines, fitted roof sections, image-derived
+estimates and generated visual detail. Some features are simplified, omitted,
+stale or offset. Where height data is missing, the software infers a plausible
+height from building class, storeys or projected area. Use this map for play
+only. These transformations are independent of the source agencies and do
+not imply their endorsement.
+
+Community Data License Agreement – Permissive – Version 2.0
+This is the Community Data License Agreement – Permissive, Version 2.0 (the “agreement”). Data Provider(s) and Data Recipient(s) agree as follows:
+1. Provision of the Data
+1.1. A Data Recipient may use, modify, and share the Data made available by Data Provider(s) under this agreement if that Data Recipient follows the terms of this agreement.
+1.2. This agreement does not impose any restriction on a Data Recipient’s use, modification, or sharing of any portions of the Data that are in the public domain or that may be used, modified, or shared under any other legal exception or limitation.
+2. Conditions for Sharing Data
+2.1. A Data Recipient may share Data, with or without modifications, so long as the Data Recipient makes available the text of this agreement with the shared Data.
+3. No Restrictions on Results
+3.1. This agreement does not impose any restriction or obligations with respect to the use, modification, or sharing of Results.
+4. No Warranty; Limitation of Liability
+4.1. All Data Recipients receive the Data subject to the following terms:
+THE DATA IS PROVIDED ON AN “AS IS” BASIS, WITHOUT REPRESENTATIONS, WARRANTIES OR CONDITIONS OF ANY KIND, EITHER EXPRESS OR IMPLIED INCLUDING, WITHOUT LIMITATION, ANY WARRANTIES OR CONDITIONS OF TITLE, NON-INFRINGEMENT, MERCHANTABILITY OR FITNESS FOR A PARTICULAR PURPOSE.
+NO DATA PROVIDER SHALL HAVE ANY LIABILITY FOR ANY DIRECT, INDIRECT, INCIDENTAL, SPECIAL, EXEMPLARY, OR CONSEQUENTIAL DAMAGES (INCLUDING WITHOUT LIMITATION LOST PROFITS), HOWEVER CAUSED AND ON ANY THEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY, OR TORT (INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE DATA OR RESULTS, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGES.
+5. Definitions
+5.1. “Data” means the material received by a Data Recipient under this agreement.
+5.2. “Data Provider” means any person who is the source of Data provided under this agreement and in reliance on a Data Recipient’s agreement to its terms.
+5.3. “Data Recipient” means any person who receives Data directly or indirectly from a Data Provider and agrees to the terms of this agreement.
+5.4. “Results” means any outcome obtained by computational analysis of Data, including for example machine learning models and models’ insights.

@@ -1,0 +1,202 @@
+HIGHWIRE
+Project credits and source guide
+
+An independent fan project made with the supplied game and character
+references. Spider-Man and Doctor Doom are Marvel characters. Characters
+and marks belong to their respective owners. No endorsement is implied.
+The licenses below concern individual materials and data sources.
+
+World and maps
+
+© OpenStreetMap contributors. Geometry and names from OpenStreetMap,
+Geofabrik extracts and processed water polygons. The combined geographic
+database is available under the Open Database License 1.0.
+https://www.openstreetmap.org/copyright
+https://opendatacommons.org/licenses/odbl/1-0/
+
+See /geo/credits.txt for the database contents, source dates, detailed
+attribution, and text of the Community Data License Agreement – Permissive
+2.0 for Microsoft Global ML Building Footprints. Other contributors include
+NYC Office of Technology and Innovation, NYC Parks, USGS 3DEP, the U.S.
+Census Bureau and Natural Earth.
+
+NYC OTI 3D Building Model, 2014 aerial survey. CityGML roof polygons have
+been converted, simplified, tiled and matched to building footprints.
+https://s-media.nyc.gov/agencies/oti/DA_WISE_GML.zip
+https://opendata.cityofnewyork.us/overview/#termsofuse
+
+Selected roof imagery uses NYC Orthos 2024, © City of New York, Office of
+Technology and Innovation (NYC OTI), CC BY 4.0. Reprojected, colour-corrected
+and compressed. See /city/orthos/CREDITS.txt for sources and modifications.
+https://creativecommons.org/licenses/by/4.0/
+
+Terrain uses Mapzen terrain tiles, Skadi elevation format, hosted on AWS.
+The project resamples and smooths elevations for play.
+https://s3.amazonaws.com/elevation-tiles-prod/skadi/
+https://registry.opendata.aws/terrain-tiles/
+
+Selected aerial imagery from USDA's National Agriculture Imagery Program,
+served through USGS The National Map, resampled and encoded in WebP.
+Geographic selection uses U.S. Census Bureau 2024 state boundaries.
+https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer
+https://www2.census.gov/geo/tiger/GENZ2024/shp/cb_2024_us_state_5m.zip
+
+Ground cover outside available photography, facade details, most roof
+details, ornament, lighting, water, street dressing and vegetation include
+generated elements. The light volumes describe simulated skies and reflected
+light. They are not field observations. See docs/Coverage.md in the project.
+
+People and materials
+
+MakeHuman Community, hm08 base, clothing helpers, targets, rig and weights.
+The character builders identify the source assets as CC0 and adapt them for
+the suit and pedestrians. See tools/hero/rig_source.py for file hashes.
+https://github.com/makehumancommunity/makehuman/tree/a8bc2d54ff0ac92e78ff71431b1023eda42bf482
+
+Poly Haven materials, panoramas and sky images, CC0 1.0. The project
+combines, grades and repacks these sources for building surfaces, room
+views, reflections, ground details, skies and combat materials.
+https://polyhaven.com/license
+https://creativecommons.org/publicdomain/zero/1.0/
+
+Architecture and panorama sources recorded in tools/city/sources.json
+
+Brick Wall 001 — Rob Tuytel, Dimitrios Savva
+https://polyhaven.com/a/brick_wall_001
+
+Brick Wall 10 — Dimitrios Savva
+https://polyhaven.com/a/brick_wall_10
+
+Factory Brick — Rob Tuytel
+https://polyhaven.com/a/factory_brick
+
+White Bricks — Rob Tuytel
+https://polyhaven.com/a/white_bricks
+
+Sandstone Blocks 05 — Rob Tuytel
+https://polyhaven.com/a/sandstone_blocks_05
+
+Concrete Tile Facade — Charlotte Baglioni
+https://polyhaven.com/a/concrete_tile_facade
+
+Concrete Floor Worn 001 — Dimitrios Savva, Rico Cilliers
+https://polyhaven.com/a/concrete_floor_worn_001
+
+Rough Concrete — Dimitrios Savva
+https://polyhaven.com/a/rough_concrete
+
+Grey Roof 01 — Rob Tuytel
+https://polyhaven.com/a/grey_roof_01
+
+Tarred Gravel — Dimitrios Savva
+https://polyhaven.com/a/tarred_gravel
+
+Weathered Plank Siding — Dimitrios Savva
+https://polyhaven.com/a/weathered_plank_siding
+
+Metal Plate 02 — Rob Tuytel
+https://polyhaven.com/a/metal_plate_02
+
+Red Slate Roof Tiles 01 — Rob Tuytel
+https://polyhaven.com/a/red_slate_roof_tiles_01
+
+Hotel Room — Greg Zaal
+https://polyhaven.com/a/hotel_room
+
+Photo Studio Loft Hall — Sergej Majboroda
+https://polyhaven.com/a/photo_studio_loft_hall
+
+Lythwood Lounge — Greg Zaal
+https://polyhaven.com/a/lythwood_lounge
+
+Poly Haven Studio — Greg Zaal
+https://polyhaven.com/a/poly_haven_studio
+
+Newman Lobby — Savva Zakharov
+https://polyhaven.com/a/newman_lobby
+
+Unfinished Office Night — Sergej Majboroda
+https://polyhaven.com/a/unfinished_office_night
+
+Warm Restaurant Night — Greg Zaal, Jarod Guest
+https://polyhaven.com/a/warm_restaurant_night
+
+Reading Room — Greg Zaal
+https://polyhaven.com/a/reading_room
+
+Modern Buildings — Greg Zaal
+https://polyhaven.com/a/modern_buildings
+
+Homecoming Center Rooftop — Dario Barresi
+https://polyhaven.com/a/homecoming_center_rooftop
+
+Canary Wharf — Andreas Mischok
+https://polyhaven.com/a/canary_wharf
+
+Joburg Central Sunset — Greg Zaal, Dimitrios Savva
+https://polyhaven.com/a/sunset_jhbcentral
+
+Concrete Wall 003 — Dimitrios Savva, Rico Cilliers
+https://polyhaven.com/a/concrete_wall_003
+
+Worn Cracked Plaster — Amal Kumar
+https://polyhaven.com/a/worn_cracked_plaster
+
+Rust Coarse 01 — Dimitrios Savva, Rico Cilliers
+https://polyhaven.com/a/rust_coarse_01
+
+Concrete Moss — Rob Tuytel
+https://polyhaven.com/a/concrete_moss
+
+Additional street and sky sources
+https://polyhaven.com/a/aerial_asphalt_01
+https://polyhaven.com/a/asphalt_04
+https://polyhaven.com/a/concrete_pavement_02
+https://polyhaven.com/a/grass_ground
+https://polyhaven.com/a/forest_floor
+https://polyhaven.com/a/kloppenheim_06_puresky
+https://polyhaven.com/a/sunflowers_puresky
+https://polyhaven.com/a/table_mountain_1_puresky
+
+The world textures called flashing.jpg and limestone.jpg correspond to
+Metal Plate 02 and Rough Concrete. Combat texture contributors and individual
+source links are listed in /combat/CREDITS.txt.
+
+Music and sound
+
+Riverlight is an adaptive score synthesized for the project. The game also
+uses edited CC0 field recordings and foley from Freesound and OpenGameArt.
+See /audio/credits.txt for the artists, individual links and processing.
+
+Typography
+
+Open Sans. Digitized data copyright (c) 2010–2011, Google Corporation.
+The bundled notice at /fonts/OpenSans-LICENSE.txt identifies Apache 2.0.
+https://www.apache.org/licenses/LICENSE-2.0
+
+Rendering
+
+Three.js
+https://threejs.org/
+
+The MIT License
+
+Copyright © 2010-2025 three.js authors
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in
+all copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN
+THE SOFTWARE.

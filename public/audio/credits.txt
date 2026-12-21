@@ -1,0 +1,78 @@
+AUDIO CREDITS
+
+Riverlight
+An original adaptive score with four synchronized parts and three cadences.
+The instruments were synthesized for this project. The game mixes the parts
+in real time as the player moves through the city and encounters opponents.
+
+Field recordings and foley
+The following recordings are used under the CC0 1.0 Universal dedication.
+https://creativecommons.org/publicdomain/zero/1.0/
+
+The game uses edited excerpts. Processing includes noise filtering, changes
+in pitch and speed, dynamic range adjustment, spatial mixing, loop crossfades,
+layering with synthesized sounds and MP3 encoding.
+
+New York and street recordings from Freesound
+
+eyesplice — New York City W 41 St. at 8th Ave NYC 06:2024
+https://freesound.org/people/eyesplice/sounds/759088/
+
+G_M_D_THREE — CANAL_STREET_NEW_YORK_A011.wav
+https://freesound.org/people/G_M_D_THREE/sounds/424404/
+
+kyles — traffic medium light slick haze wet close tires NY MS.wav
+https://freesound.org/people/kyles/sounds/451082/
+
+chripei — SIREN BLIPS.wav
+https://freesound.org/people/chripei/sounds/393665/
+
+blaukreuz — 120308_Manhattan59th01.wav
+https://freesound.org/people/blaukreuz/sounds/212197/
+
+SpliceSound — NYC exterior ambience, Myrtle-Broadway, traffic, elevated trains, moderate walla.wav
+https://freesound.org/people/SpliceSound/sounds/260192/
+
+Environmental recordings and foley from OpenGameArt
+
+Fantozzi — Fantozzi's Footsteps (Grass/Sand & Stone), submitted by qubodup
+https://opengameart.org/content/fantozzis-footsteps-grasssand-stone
+
+pyranostudios — Air whoosh
+https://opengameart.org/content/air-whoosh
+
+WuxiaScrub — Rain + Long Thunder
+https://opengameart.org/content/rain-long-thunder
+
+Thimras — Park ambiences
+https://opengameart.org/content/park-ambiences
+
+transitking — Water Waves, submitted by qubodup
+https://opengameart.org/content/water-waves
+
+Independent.nu — 37 hits/punches, submitted by qubodup
+https://opengameart.org/content/37-hitspunches
+
+HaelDB — Footsteps Leather, Cloth, Armor, used under the CC0 option
+https://opengameart.org/content/footsteps-leather-cloth-armor
+
+sinny — small metal clasp (open, close, switching)
+https://opengameart.org/content/small-metal-clasp-open-close-switching
+
+BMacZero — Electricity Sound Effects
+https://opengameart.org/content/electricity-sound-effects-0
+
+themightyglider — Camera
+https://opengameart.org/content/camera
+
+StarNinjas — Crowd Shouting/Speaking Ambience
+https://opengameart.org/content/crowd-shoutingspeaking-ambience
+
+qubodup — Metal Interactions
+https://opengameart.org/content/metal-interactions
+
+artisticdude — Swishes Sound Pack
+https://opengameart.org/content/swishes-sound-pack
+
+ezwa — 6 Short water splashes, submitted by qubodup
+https://opengameart.org/content/6-short-water-splashes

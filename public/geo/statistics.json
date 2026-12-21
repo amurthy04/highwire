@@ -1,0 +1,301 @@
+{
+  "regions": 17810,
+  "sea": 6650,
+  "detail": {
+    "regions": 17810,
+    "tiles": 1139840,
+    "empty": 153105,
+    "buildings": 9394389,
+    "outlines": 9376922,
+    "parts": 39122,
+    "doitt": 1077071,
+    "surveyedPatches": 46982,
+    "roads": 3471929,
+    "trees": 1064554,
+    "areas": 1972798,
+    "water": 896162,
+    "maxHeight": 541,
+    "maxBuildings": 1495,
+    "maxRoads": 571
+  },
+  "distant": {
+    "regions": 17786,
+    "tiles": 71144,
+    "empty": 2334,
+    "buildings": 3342114,
+    "outlines": 3341992,
+    "parts": 39116,
+    "doitt": 142010,
+    "surveyedPatches": 133,
+    "roads": 333720,
+    "trees": 0,
+    "areas": 778680,
+    "water": 202485,
+    "maxHeight": 541,
+    "maxBuildings": 6508,
+    "maxRoads": 717
+  },
+  "sourceOutlines": {
+    "osm": 4601689,
+    "oti_photo": 1003885,
+    "oti_manual": 73186,
+    "ms": 3698162
+  },
+  "baseHeights": {
+    "oti_height": 1075981,
+    "osm_height": 241202,
+    "osm_levels": 46842,
+    "osm_part": 124,
+    "ml_height": 6614732,
+    "inferred": 1398041
+  },
+  "pointClouds": {
+    "albany": {
+      "source": "NY_FEMAR2_Central_4_2018",
+      "returns": 20599399,
+      "bounds": [
+        16896,
+        -214016,
+        21504,
+        -209408
+      ],
+      "regions": 4,
+      "height": 7683,
+      "buildings": 12210,
+      "flat": 1802,
+      "patches": 6530,
+      "gable": 1765,
+      "hip": 47,
+      "shed": 823,
+      "terrace": 90
+    },
+    "atlantic": {
+      "source": "NJ_SouthernNJ_2018",
+      "returns": 17238686,
+      "bounds": [
+        -40448,
+        152064,
+        -34304,
+        155648
+      ],
+      "regions": 2,
+      "flat": 1092,
+      "patches": 3928,
+      "buildings": 6244,
+      "shed": 176,
+      "gable": 1188,
+      "height": 3689,
+      "hip": 40,
+      "terrace": 59
+    },
+    "buffalo": {
+      "source": "NY_3County_2019",
+      "returns": 15666139,
+      "bounds": [
+        -415232,
+        -240128,
+        -409600,
+        -234496
+      ],
+      "regions": 4,
+      "flat": 844,
+      "patches": 6639,
+      "buildings": 11860,
+      "height": 8101,
+      "gable": 2698,
+      "shed": 113,
+      "hip": 30,
+      "terrace": 74
+    },
+    "camden": {
+      "source": "USGS_LPC_DE_DelawareValley_HD_2015_LAS_2017",
+      "returns": 11007595,
+      "bounds": [
+        -96768,
+        88064,
+        -92672,
+        92160
+      ],
+      "regions": 4,
+      "terrace": 33,
+      "patches": 3263,
+      "buildings": 6463,
+      "hip": 12,
+      "height": 3771,
+      "flat": 2065,
+      "gable": 495,
+      "shed": 87
+    },
+    "cornell": {
+      "source": "NY_FingerLakes_2020_A20",
+      "returns": 22241177,
+      "bounds": [
+        -213504,
+        -190464,
+        -208896,
+        -186880
+      ],
+      "regions": 2,
+      "height": 1075,
+      "buildings": 2061,
+      "gable": 615,
+      "patches": 1821,
+      "flat": 216,
+      "hip": 39,
+      "shed": 63,
+      "terrace": 50,
+      "landmarks": 3
+    },
+    "jersey": {
+      "source": "NJ_NE6County_B23_2023",
+      "returns": 31820949,
+      "bounds": [
+        -7168,
+        -2048,
+        -2560,
+        5632
+      ],
+      "regions": 1,
+      "flat": 444,
+      "patches": 1319,
+      "buildings": 2448,
+      "height": 1210,
+      "shed": 725,
+      "terrace": 32,
+      "gable": 34,
+      "hip": 3
+    },
+    "newark": {
+      "source": "NJ_NE6County_B23_2023",
+      "returns": 30125129,
+      "bounds": [
+        -18432,
+        -1536,
+        -12800,
+        4096
+      ],
+      "regions": 2,
+      "terrace": 53,
+      "patches": 698,
+      "buildings": 905,
+      "flat": 242,
+      "gable": 93,
+      "height": 403,
+      "hip": 15,
+      "shed": 99
+    },
+    "newbrunswick": {
+      "source": "NJ_NW6Co_2017",
+      "returns": 5259506,
+      "bounds": [
+        -41472,
+        26112,
+        -36864,
+        30208
+      ],
+      "regions": 4,
+      "height": 1422,
+      "buildings": 2550,
+      "hip": 9,
+      "patches": 2117,
+      "flat": 107,
+      "gable": 957,
+      "terrace": 4,
+      "shed": 51
+    },
+    "princeton": {
+      "source": "USGS_LPC_DE_DelawareValley_HD_2015_LAS_2017",
+      "returns": 46928910,
+      "bounds": [
+        -58880,
+        42496,
+        -54784,
+        46080
+      ],
+      "regions": 4,
+      "height": 2152,
+      "buildings": 3310,
+      "terrace": 82,
+      "patches": 2206,
+      "gable": 738,
+      "flat": 233,
+      "shed": 53,
+      "hip": 44,
+      "landmarks": 8
+    },
+    "rochester": {
+      "source": "NY_FEMAR2_Central_3_2018",
+      "returns": 26198493,
+      "bounds": [
+        -308224,
+        -269824,
+        -303104,
+        -265216
+      ],
+      "regions": 4,
+      "height": 11072,
+      "buildings": 15491,
+      "gable": 3172,
+      "patches": 7812,
+      "shed": 199,
+      "flat": 912,
+      "hip": 33,
+      "terrace": 103
+    },
+    "syracuse": {
+      "source": "NY_FEMAR2_Central_3_2018",
+      "returns": 31942718,
+      "bounds": [
+        -184320,
+        -257536,
+        -179712,
+        -252928
+      ],
+      "regions": 4,
+      "height": 7415,
+      "buildings": 11205,
+      "gable": 2428,
+      "patches": 6624,
+      "flat": 1013,
+      "hip": 79,
+      "terrace": 141,
+      "shed": 129
+    },
+    "trenton": {
+      "source": "USGS_LPC_DE_DelawareValley_HD_2015_LAS_2017",
+      "returns": 14051772,
+      "bounds": [
+        -67072,
+        56320,
+        -62464,
+        60416
+      ],
+      "regions": 4,
+      "height": 13769,
+      "buildings": 16530,
+      "flat": 942,
+      "patches": 4025,
+      "gable": 1120,
+      "hip": 18,
+      "terrace": 70,
+      "shed": 611
+    }
+  },
+  "gazetteer": {
+    "places": 49954,
+    "streets": 328481
+  },
+  "atlas": {
+    "0": 1,
+    "1": 4,
+    "2": 16,
+    "3": 64,
+    "4": 256,
+    "5": 336,
+    "6": 1162,
+    "7": 4306,
+    "8": 832,
+    "9": 1720,
+    "10": 2144
+  }
+}
