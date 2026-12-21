@@ -46,24 +46,26 @@ export class FoliageAudio {
 
     // Sample the ear between mixer ticks. Each displaced spray stays at its
     // world position while the listener passes it, including on a steep dive.
+    // The pass above already debounces each tree. A mixer-wide cooldown
+    // would mute a second crown brushed within the same fraction of a second.
     this.mixer.listen(frame)
     const at={x,y,z},elapsed=clamp(brush.elapsed,0,dt)
     const flow=Math.sqrt(clamp((speed-2)/47))
     if(gust){
       pass.gust=true
-      this.mixer.contact('leafGust',{at,elapsed,range:4.7,repeat:.137,
+      this.mixer.contact('leafGust',{at,elapsed,range:4.7,repeat:0,
         gain:(.022+.052*flow+.032*strength)*(1-.22*wet),
         rate:.69+.24*flow+.17*random(id),hz:4900+2650*flow-2400*wet})
     }
     if(leaves){
       pass.leaves=true
-      this.mixer.contact('leaves',{at,elapsed,range:3.8,repeat:.093,
+      this.mixer.contact('leaves',{at,elapsed,range:3.8,repeat:0,
         gain:(.038+.092*flow+.055*strength)*(1-.28*wet),
         rate:.75+.23*flow+.21*random(id+1),hz:8600+4200*strength-5400*wet})
     }
     if(twig){
       pass.twig=true
-      this.mixer.contact('twig',{at,elapsed,range:3,repeat:.192,
+      this.mixer.contact('twig',{at,elapsed,range:3,repeat:0,
         gain:(.035+.055*strength)*(1-wet),delay:.004+.012*random(id+2),
         rate:.84+.37*random(id+3),hz:11600-5100*wet})
     }

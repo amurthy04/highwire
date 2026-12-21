@@ -1,6 +1,26 @@
 # Highwire
 
+Highwire is a third-person web-swinging game set in New York and New Jersey. The repository includes the playable world, character models, sound, and precomputed lighting. See [coverage](docs/Coverage.md) for the limits of the geographic data and [credits](public/credits.txt) for sources and rights.
+
+## Play from GitHub
+
+Install Node.js 22.12 or newer and use a browser with WebGL 2 and graphics acceleration. The checkout includes about 1.4 GB of game assets. No separate map download or GPU cluster is required.
+
+```sh
+git clone --depth 1 https://github.com/amurthy04/highwire.git
+cd highwire
+npm ci
+npm run build
+npm start
+```
+
+Open [Highwire on this computer](http://127.0.0.1:49271/) and hold **W + Shift** to leave the starting roof. Press **H** for controls. Stop the server with **Ctrl + C**.
+
+For development, use `npm run dev`. Run `npm run check` and `npm test` to check the source and tests.
+
 ## Play on an Apple silicon Mac
+
+You can play directly from the checkout using the steps above. To make an offline app after building, install Go 1.24 or later and run `sh tools/mac/build.sh package`. The ZIP is written to `work/mac/Highwire-Mac.zip`.
 
 Extract the Mac ZIP in Finder and open **Highwire.app** inside the Highwire folder. The app runs on Apple silicon with macOS 13 or later. It opens [the game](http://127.0.0.1:49271/) in Chrome if installed, otherwise Safari. Use a browser with WebGL 2 and graphics acceleration. Close all game tabs to stop the launcher.
 
@@ -44,4 +64,4 @@ Automatic starts at Cinematic on recognized Apple silicon Macs and adjusts resol
 - [Production notes](docs/Production.md) describe the game systems, references, known limits and reproduction steps.
 - [GPU costs and checks](docs/GPU/README.md) list each job, input evidence and validation.
 - [Credits and data licenses](public/credits.txt) cover the supplied project and its source assets.
-- The source is in `src`, the shipped runtime is in `dist`, and `public` contains game assets. Run `shasum -a 256 -c MANIFEST.sha256` here to check the original release files.
+- The source is in `src`, tests are in `tests`, and `public` contains game assets. The build generates `dist` locally.

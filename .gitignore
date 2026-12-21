@@ -3,6 +3,7 @@ dist/
 work/
 artifacts/
 *.log
+!docs/GPU/*.log
 __pycache__/
 .venv/
 .env*

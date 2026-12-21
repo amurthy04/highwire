@@ -1,0 +1,36 @@
+Field midtown
+NVIDIA H200, 1024 rays, 4 diffuse scattering events, 29416 mapped pieces
+layer 4 of 24 in 0.87 seconds
+layer 8 of 24 in 1.14 seconds
+layer 12 of 24 in 1.50 seconds
+layer 16 of 24 in 1.91 seconds
+layer 20 of 24 in 2.32 seconds
+layer 24 of 24 in 2.70 seconds
+midtown 0a2f687eeabc54afcc95aa0ba434dbc1d5e88167833c5d18f2f39766e6bf7991
+Field columbia
+NVIDIA H200, 1024 rays, 4 diffuse scattering events, 12768 mapped pieces
+layer 4 of 24 in 0.46 seconds
+layer 8 of 24 in 0.65 seconds
+layer 12 of 24 in 0.90 seconds
+layer 16 of 24 in 1.15 seconds
+layer 20 of 24 in 1.37 seconds
+layer 24 of 24 in 1.55 seconds
+columbia b906f624175e9d603d3622afe51ff1e8329d65d899aba2de2d47a31f55aab1e4
+Field brooklyn
+NVIDIA H200, 1024 rays, 4 diffuse scattering events, 15387 mapped pieces
+layer 4 of 24 in 0.56 seconds
+layer 8 of 24 in 0.87 seconds
+layer 12 of 24 in 1.18 seconds
+layer 16 of 24 in 1.48 seconds
+layer 20 of 24 in 1.76 seconds
+layer 24 of 24 in 2.01 seconds
+brooklyn aff709a0eb88e80b822845a0dc732c743924255cf51356bce5ee82941b591f22
+Field montclair
+NVIDIA H200, 1024 rays, 4 diffuse scattering events, 6587 mapped pieces
+layer 4 of 24 in 0.40 seconds
+layer 8 of 24 in 0.40 seconds
+layer 12 of 24 in 0.49 seconds
+layer 16 of 24 in 0.68 seconds
+layer 20 of 24 in 0.88 seconds
+layer 24 of 24 in 1.05 seconds
+montclair 76f874b664394c89fc42a2db9838b9e174459b8de1379af372421741043c7906

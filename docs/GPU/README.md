@@ -13,7 +13,7 @@ All seven task records completed with exit status 0. There were five submissions
 | 643739 | Stone and masonry aperture | 5 | 0.00125 |
 | **Total** | | **152** | **0.03800** |
 
-The estimate uses elapsed allocation time from the [Slurm ledger](ledger.txt) and the [UW Tillicum rate](https://hyak.uw.edu/docs/systems/tillicum/scheduling-jobs/) of $0.90 per normal H200 hour. The final account reading was $186.68 used out of $250, leaving $63.32 across projects. The account total includes other work and may lag. The calculator is an estimate pending posted billing. The queue was empty at the last check and the Terminal connection was closed.
+The estimate uses elapsed allocation time from the [Slurm ledger](ledger.txt) and the [UW Tillicum rate](https://hyak.uw.edu/docs/systems/tillicum/scheduling-jobs/) of $0.90 per normal H200 hour. The estimate covers only the seven jobs in this table.
 
 ## Checks
 

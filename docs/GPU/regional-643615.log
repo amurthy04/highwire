@@ -1,0 +1,432 @@
+brooklyn.bin.gz: OK
+columbia.bin.gz: OK
+cornell.bin.gz: OK
+financial.bin.gz: OK
+harlem.bin.gz: OK
+jersey.bin.gz: OK
+liberty.bin.gz: OK
+montclair.bin.gz: OK
+newark.bin.gz: OK
+princeton.bin.gz: OK
+village.bin.gz: OK
+regions.json: OK
+regions.slurm: OK
+bake.cu: OK
+Regional survey princeton -56856 44408 20
+CUDA NVIDIA H200 (compute 9.0)
+4642 roof patches, 102.05m peak. 512 x 512 x 32 probes, 512 directions x 246 rings.
+Sun visibility complete at 0.446 s.
+Layer  1/32 at  21.15 m complete at 0.527 s.
+Layer  2/32 at  25.51 m complete at 0.609 s.
+Layer  3/32 at  30.29 m complete at 0.693 s.
+Layer  4/32 at  35.49 m complete at 0.779 s.
+Layer  5/32 at  41.11 m complete at 0.866 s.
+Layer  6/32 at  47.15 m complete at 0.966 s.
+Layer  7/32 at  53.61 m complete at 1.079 s.
+Layer  8/32 at  60.49 m complete at 1.250 s.
+Layer  9/32 at  67.79 m complete at 1.451 s.
+Layer 10/32 at  75.51 m complete at 1.662 s.
+Layer 11/32 at  83.65 m complete at 1.869 s.
+Layer 12/32 at  92.21 m complete at 2.077 s.
+Layer 13/32 at 101.19 m complete at 2.284 s.
+Layer 14/32 at 110.59 m complete at 2.490 s.
+Layer 15/32 at 120.41 m complete at 2.697 s.
+Layer 16/32 at 130.65 m complete at 2.906 s.
+Layer 17/32 at 141.31 m complete at 3.114 s.
+Layer 18/32 at 152.39 m complete at 3.323 s.
+Layer 19/32 at 163.89 m complete at 3.530 s.
+Layer 20/32 at 175.81 m complete at 3.737 s.
+Layer 21/32 at 188.15 m complete at 3.943 s.
+Layer 22/32 at 200.91 m complete at 4.150 s.
+Layer 23/32 at 214.09 m complete at 4.357 s.
+Layer 24/32 at 227.69 m complete at 4.564 s.
+Layer 25/32 at 241.71 m complete at 4.772 s.
+Layer 26/32 at 256.15 m complete at 4.979 s.
+Layer 27/32 at 271.01 m complete at 5.188 s.
+Layer 28/32 at 286.29 m complete at 5.394 s.
+Layer 29/32 at 301.99 m complete at 5.602 s.
+Layer 30/32 at 318.11 m complete at 5.809 s.
+Layer 31/32 at 334.65 m complete at 6.017 s.
+Layer 32/32 at 351.61 m complete at 6.224 s.
+Saved 100663392 bytes in 6.248 s.
+SHA256 9576020e6f54d7a2d0f9bb669c644efa24d3cf78b9ddaaf21f16b44a81ad43bf princeton
+Regional survey cornell -210944 -188796 104
+CUDA NVIDIA H200 (compute 9.0)
+5666 roof patches, 315.70m peak. 512 x 512 x 32 probes, 512 directions x 246 rings.
+Sun visibility complete at 0.464 s.
+Layer  1/32 at 105.15 m complete at 0.464 s.
+Layer  2/32 at 109.51 m complete at 0.464 s.
+Layer  3/32 at 114.29 m complete at 0.464 s.
+Layer  4/32 at 119.49 m complete at 0.531 s.
+Layer  5/32 at 125.11 m complete at 0.613 s.
+Layer  6/32 at 131.15 m complete at 0.702 s.
+Layer  7/32 at 137.61 m complete at 0.803 s.
+Layer  8/32 at 144.49 m complete at 0.909 s.
+Layer  9/32 at 151.79 m complete at 1.018 s.
+Layer 10/32 at 159.51 m complete at 1.131 s.
+Layer 11/32 at 167.65 m complete at 1.246 s.
+Layer 12/32 at 176.21 m complete at 1.363 s.
+Layer 13/32 at 185.19 m complete at 1.483 s.
+Layer 14/32 at 194.59 m complete at 1.602 s.
+Layer 15/32 at 204.41 m complete at 1.723 s.
+Layer 16/32 at 214.65 m complete at 1.844 s.
+Layer 17/32 at 225.31 m complete at 1.966 s.
+Layer 18/32 at 236.39 m complete at 2.088 s.
+Layer 19/32 at 247.89 m complete at 2.266 s.
+Layer 20/32 at 259.81 m complete at 2.475 s.
+Layer 21/32 at 272.15 m complete at 2.686 s.
+Layer 22/32 at 284.91 m complete at 2.897 s.
+Layer 23/32 at 298.09 m complete at 3.104 s.
+Layer 24/32 at 311.69 m complete at 3.313 s.
+Layer 25/32 at 325.71 m complete at 3.521 s.
+Layer 26/32 at 340.15 m complete at 3.729 s.
+Layer 27/32 at 355.01 m complete at 3.935 s.
+Layer 28/32 at 370.29 m complete at 4.143 s.
+Layer 29/32 at 385.99 m complete at 4.349 s.
+Layer 30/32 at 402.11 m complete at 4.555 s.
+Layer 31/32 at 418.65 m complete at 4.763 s.
+Layer 32/32 at 435.61 m complete at 4.969 s.
+Saved 100663392 bytes in 5.015 s.
+SHA256 4a65ad5aff0382dbd35c66db6e31c194e50f351fe880ba04919dfd148823b4f6 cornell
+Regional survey columbia 2024 -6620 0
+CUDA NVIDIA H200 (compute 9.0)
+12768 roof patches, 173.70m peak. 512 x 512 x 32 probes, 512 directions x 246 rings.
+Sun visibility complete at 0.435 s.
+Layer  1/32 at   1.15 m complete at 0.534 s.
+Layer  2/32 at   5.51 m complete at 0.648 s.
+Layer  3/32 at  10.29 m complete at 0.763 s.
+Layer  4/32 at  15.49 m complete at 0.902 s.
+Layer  5/32 at  21.11 m complete at 1.047 s.
+Layer  6/32 at  27.15 m complete at 1.200 s.
+Layer  7/32 at  33.61 m complete at 1.377 s.
+Layer  8/32 at  40.49 m complete at 1.568 s.
+Layer  9/32 at  47.79 m complete at 1.764 s.
+Layer 10/32 at  55.51 m complete at 1.965 s.
+Layer 11/32 at  63.65 m complete at 2.168 s.
+Layer 12/32 at  72.21 m complete at 2.375 s.
+Layer 13/32 at  81.19 m complete at 2.582 s.
+Layer 14/32 at  90.59 m complete at 2.786 s.
+Layer 15/32 at 100.41 m complete at 2.992 s.
+Layer 16/32 at 110.65 m complete at 3.198 s.
+Layer 17/32 at 121.31 m complete at 3.406 s.
+Layer 18/32 at 132.39 m complete at 3.615 s.
+Layer 19/32 at 143.89 m complete at 3.824 s.
+Layer 20/32 at 155.81 m complete at 4.034 s.
+Layer 21/32 at 168.15 m complete at 4.245 s.
+Layer 22/32 at 180.91 m complete at 4.455 s.
+Layer 23/32 at 194.09 m complete at 4.667 s.
+Layer 24/32 at 207.69 m complete at 4.877 s.
+Layer 25/32 at 221.71 m complete at 5.088 s.
+Layer 26/32 at 236.15 m complete at 5.299 s.
+Layer 27/32 at 251.01 m complete at 5.508 s.
+Layer 28/32 at 266.29 m complete at 5.719 s.
+Layer 29/32 at 281.99 m complete at 5.930 s.
+Layer 30/32 at 298.11 m complete at 6.141 s.
+Layer 31/32 at 314.65 m complete at 6.352 s.
+Layer 32/32 at 331.61 m complete at 6.562 s.
+Saved 100663392 bytes in 6.586 s.
+SHA256 6eb2eac347cae59b2181d72612d9af0fdfcea6ce47b74142221295e65902b97f columbia
+Regional survey village -940 1872 0
+CUDA NVIDIA H200 (compute 9.0)
+28794 roof patches, 275.00m peak. 512 x 512 x 32 probes, 512 directions x 246 rings.
+Sun visibility complete at 0.441 s.
+Layer  1/32 at   1.15 m complete at 0.441 s.
+Layer  2/32 at   5.51 m complete at 0.513 s.
+Layer  3/32 at  10.29 m complete at 0.632 s.
+Layer  4/32 at  15.49 m complete at 0.761 s.
+Layer  5/32 at  21.11 m complete at 0.893 s.
+Layer  6/32 at  27.15 m complete at 1.038 s.
+Layer  7/32 at  33.61 m complete at 1.201 s.
+Layer  8/32 at  40.49 m complete at 1.381 s.
+Layer  9/32 at  47.79 m complete at 1.568 s.
+Layer 10/32 at  55.51 m complete at 1.765 s.
+Layer 11/32 at  63.65 m complete at 1.971 s.
+Layer 12/32 at  72.21 m complete at 2.178 s.
+Layer 13/32 at  81.19 m complete at 2.386 s.
+Layer 14/32 at  90.59 m complete at 2.593 s.
+Layer 15/32 at 100.41 m complete at 2.801 s.
+Layer 16/32 at 110.65 m complete at 3.012 s.
+Layer 17/32 at 121.31 m complete at 3.224 s.
+Layer 18/32 at 132.39 m complete at 3.438 s.
+Layer 19/32 at 143.89 m complete at 3.649 s.
+Layer 20/32 at 155.81 m complete at 3.862 s.
+Layer 21/32 at 168.15 m complete at 4.075 s.
+Layer 22/32 at 180.91 m complete at 4.286 s.
+Layer 23/32 at 194.09 m complete at 4.499 s.
+Layer 24/32 at 207.69 m complete at 4.712 s.
+Layer 25/32 at 221.71 m complete at 4.923 s.
+Layer 26/32 at 236.15 m complete at 5.134 s.
+Layer 27/32 at 251.01 m complete at 5.347 s.
+Layer 28/32 at 266.29 m complete at 5.559 s.
+Layer 29/32 at 281.99 m complete at 5.772 s.
+Layer 30/32 at 298.11 m complete at 5.986 s.
+Layer 31/32 at 314.65 m complete at 6.197 s.
+Layer 32/32 at 331.61 m complete at 6.408 s.
+Saved 100663392 bytes in 6.455 s.
+SHA256 a7b19ce8a7d4428468272765357854b733eee3ba8cfa8851ded62c7ab80240ff village
+Regional survey financial -2416 3920 0
+CUDA NVIDIA H200 (compute 9.0)
+9922 roof patches, 379.70m peak. 512 x 512 x 32 probes, 512 directions x 246 rings.
+Sun visibility complete at 0.446 s.
+Layer  1/32 at   1.15 m complete at 0.560 s.
+Layer  2/32 at   5.51 m complete at 0.723 s.
+Layer  3/32 at  10.29 m complete at 0.907 s.
+Layer  4/32 at  15.49 m complete at 1.093 s.
+Layer  5/32 at  21.11 m complete at 1.278 s.
+Layer  6/32 at  27.15 m complete at 1.470 s.
+Layer  7/32 at  33.61 m complete at 1.660 s.
+Layer  8/32 at  40.49 m complete at 1.854 s.
+Layer  9/32 at  47.79 m complete at 2.049 s.
+Layer 10/32 at  55.51 m complete at 2.243 s.
+Layer 11/32 at  63.65 m complete at 2.441 s.
+Layer 12/32 at  72.21 m complete at 2.641 s.
+Layer 13/32 at  81.19 m complete at 2.837 s.
+Layer 14/32 at  90.59 m complete at 3.036 s.
+Layer 15/32 at 100.41 m complete at 3.237 s.
+Layer 16/32 at 110.65 m complete at 3.436 s.
+Layer 17/32 at 121.31 m complete at 3.636 s.
+Layer 18/32 at 132.39 m complete at 3.839 s.
+Layer 19/32 at 143.89 m complete at 4.040 s.
+Layer 20/32 at 155.81 m complete at 4.241 s.
+Layer 21/32 at 168.15 m complete at 4.443 s.
+Layer 22/32 at 180.91 m complete at 4.645 s.
+Layer 23/32 at 194.09 m complete at 4.848 s.
+Layer 24/32 at 207.69 m complete at 5.051 s.
+Layer 25/32 at 221.71 m complete at 5.255 s.
+Layer 26/32 at 236.15 m complete at 5.459 s.
+Layer 27/32 at 251.01 m complete at 5.665 s.
+Layer 28/32 at 266.29 m complete at 5.870 s.
+Layer 29/32 at 281.99 m complete at 6.075 s.
+Layer 30/32 at 298.11 m complete at 6.283 s.
+Layer 31/32 at 314.65 m complete at 6.490 s.
+Layer 32/32 at 331.61 m complete at 6.696 s.
+Saved 100663392 bytes in 6.720 s.
+SHA256 ae2c22da5db96d194973cd8ea4bcb1f8a351a70918359aa9febe0e31dcc31265 financial
+Regional survey brooklyn -368 3920 0
+CUDA NVIDIA H200 (compute 9.0)
+15387 roof patches, 294.20m peak. 512 x 512 x 32 probes, 512 directions x 246 rings.
+Sun visibility complete at 0.461 s.
+Layer  1/32 at   1.15 m complete at 0.535 s.
+Layer  2/32 at   5.51 m complete at 0.638 s.
+Layer  3/32 at  10.29 m complete at 0.802 s.
+Layer  4/32 at  15.49 m complete at 0.968 s.
+Layer  5/32 at  21.11 m complete at 1.142 s.
+Layer  6/32 at  27.15 m complete at 1.316 s.
+Layer  7/32 at  33.61 m complete at 1.501 s.
+Layer  8/32 at  40.49 m complete at 1.697 s.
+Layer  9/32 at  47.79 m complete at 1.899 s.
+Layer 10/32 at  55.51 m complete at 2.100 s.
+Layer 11/32 at  63.65 m complete at 2.306 s.
+Layer 12/32 at  72.21 m complete at 2.509 s.
+Layer 13/32 at  81.19 m complete at 2.715 s.
+Layer 14/32 at  90.59 m complete at 2.919 s.
+Layer 15/32 at 100.41 m complete at 3.126 s.
+Layer 16/32 at 110.65 m complete at 3.332 s.
+Layer 17/32 at 121.31 m complete at 3.539 s.
+Layer 18/32 at 132.39 m complete at 3.743 s.
+Layer 19/32 at 143.89 m complete at 3.952 s.
+Layer 20/32 at 155.81 m complete at 4.157 s.
+Layer 21/32 at 168.15 m complete at 4.363 s.
+Layer 22/32 at 180.91 m complete at 4.567 s.
+Layer 23/32 at 194.09 m complete at 4.772 s.
+Layer 24/32 at 207.69 m complete at 4.976 s.
+Layer 25/32 at 221.71 m complete at 5.181 s.
+Layer 26/32 at 236.15 m complete at 5.386 s.
+Layer 27/32 at 251.01 m complete at 5.591 s.
+Layer 28/32 at 266.29 m complete at 5.795 s.
+Layer 29/32 at 281.99 m complete at 6.000 s.
+Layer 30/32 at 298.11 m complete at 6.204 s.
+Layer 31/32 at 314.65 m complete at 6.409 s.
+Layer 32/32 at 331.61 m complete at 6.615 s.
+Saved 100663392 bytes in 6.638 s.
+SHA256 83ad8793caa28c20d48423704222d242c51ab3296e6055d076dac2cc9f8d7d60 brooklyn
+Regional survey jersey -4464 3248 0
+CUDA NVIDIA H200 (compute 9.0)
+4138 roof patches, 277.60m peak. 512 x 512 x 32 probes, 512 directions x 246 rings.
+Sun visibility complete at 0.439 s.
+Layer  1/32 at   1.15 m complete at 0.543 s.
+Layer  2/32 at   5.51 m complete at 0.719 s.
+Layer  3/32 at  10.29 m complete at 0.895 s.
+Layer  4/32 at  15.49 m complete at 1.087 s.
+Layer  5/32 at  21.11 m complete at 1.283 s.
+Layer  6/32 at  27.15 m complete at 1.479 s.
+Layer  7/32 at  33.61 m complete at 1.682 s.
+Layer  8/32 at  40.49 m complete at 1.889 s.
+Layer  9/32 at  47.79 m complete at 2.095 s.
+Layer 10/32 at  55.51 m complete at 2.305 s.
+Layer 11/32 at  63.65 m complete at 2.509 s.
+Layer 12/32 at  72.21 m complete at 2.713 s.
+Layer 13/32 at  81.19 m complete at 2.920 s.
+Layer 14/32 at  90.59 m complete at 3.126 s.
+Layer 15/32 at 100.41 m complete at 3.334 s.
+Layer 16/32 at 110.65 m complete at 3.540 s.
+Layer 17/32 at 121.31 m complete at 3.744 s.
+Layer 18/32 at 132.39 m complete at 3.947 s.
+Layer 19/32 at 143.89 m complete at 4.152 s.
+Layer 20/32 at 155.81 m complete at 4.356 s.
+Layer 21/32 at 168.15 m complete at 4.561 s.
+Layer 22/32 at 180.91 m complete at 4.765 s.
+Layer 23/32 at 194.09 m complete at 4.971 s.
+Layer 24/32 at 207.69 m complete at 5.175 s.
+Layer 25/32 at 221.71 m complete at 5.380 s.
+Layer 26/32 at 236.15 m complete at 5.585 s.
+Layer 27/32 at 251.01 m complete at 5.790 s.
+Layer 28/32 at 266.29 m complete at 5.996 s.
+Layer 29/32 at 281.99 m complete at 6.200 s.
+Layer 30/32 at 298.11 m complete at 6.405 s.
+Layer 31/32 at 314.65 m complete at 6.610 s.
+Layer 32/32 at 331.61 m complete at 6.815 s.
+Saved 100663392 bytes in 6.838 s.
+SHA256 30cf34937c0f1bfdc11d11f2b8dbf82b60bc7f2b6490e700b28e9b09fefabce2 jersey
+Regional survey newark -15172 1488 0
+CUDA NVIDIA H200 (compute 9.0)
+9397 roof patches, 114.40m peak. 512 x 512 x 32 probes, 512 directions x 246 rings.
+Sun visibility complete at 0.448 s.
+Layer  1/32 at   1.15 m complete at 0.511 s.
+Layer  2/32 at   5.51 m complete at 0.603 s.
+Layer  3/32 at  10.29 m complete at 0.763 s.
+Layer  4/32 at  15.49 m complete at 0.952 s.
+Layer  5/32 at  21.11 m complete at 1.150 s.
+Layer  6/32 at  27.15 m complete at 1.353 s.
+Layer  7/32 at  33.61 m complete at 1.564 s.
+Layer  8/32 at  40.49 m complete at 1.772 s.
+Layer  9/32 at  47.79 m complete at 1.984 s.
+Layer 10/32 at  55.51 m complete at 2.197 s.
+Layer 11/32 at  63.65 m complete at 2.410 s.
+Layer 12/32 at  72.21 m complete at 2.620 s.
+Layer 13/32 at  81.19 m complete at 2.831 s.
+Layer 14/32 at  90.59 m complete at 3.039 s.
+Layer 15/32 at 100.41 m complete at 3.250 s.
+Layer 16/32 at 110.65 m complete at 3.459 s.
+Layer 17/32 at 121.31 m complete at 3.669 s.
+Layer 18/32 at 132.39 m complete at 3.878 s.
+Layer 19/32 at 143.89 m complete at 4.089 s.
+Layer 20/32 at 155.81 m complete at 4.300 s.
+Layer 21/32 at 168.15 m complete at 4.510 s.
+Layer 22/32 at 180.91 m complete at 4.721 s.
+Layer 23/32 at 194.09 m complete at 4.932 s.
+Layer 24/32 at 207.69 m complete at 5.142 s.
+Layer 25/32 at 221.71 m complete at 5.353 s.
+Layer 26/32 at 236.15 m complete at 5.563 s.
+Layer 27/32 at 251.01 m complete at 5.773 s.
+Layer 28/32 at 266.29 m complete at 5.984 s.
+Layer 29/32 at 281.99 m complete at 6.193 s.
+Layer 30/32 at 298.11 m complete at 6.403 s.
+Layer 31/32 at 314.65 m complete at 6.613 s.
+Layer 32/32 at 331.61 m complete at 6.822 s.
+Saved 100663392 bytes in 6.846 s.
+SHA256 03004d83785fcf5da26b2fd08949d4a36e99255e4d8ce35ddc1ed2e248441fe5 newark
+Regional survey montclair -19408 -7264 24
+CUDA NVIDIA H200 (compute 9.0)
+6587 roof patches, 198.85m peak. 512 x 512 x 32 probes, 512 directions x 246 rings.
+Sun visibility complete at 0.455 s.
+Layer  1/32 at  25.15 m complete at 0.455 s.
+Layer  2/32 at  29.51 m complete at 0.455 s.
+Layer  3/32 at  34.29 m complete at 0.455 s.
+Layer  4/32 at  39.49 m complete at 0.455 s.
+Layer  5/32 at  45.11 m complete at 0.455 s.
+Layer  6/32 at  51.15 m complete at 0.455 s.
+Layer  7/32 at  57.61 m complete at 0.455 s.
+Layer  8/32 at  64.49 m complete at 0.513 s.
+Layer  9/32 at  71.79 m complete at 0.594 s.
+Layer 10/32 at  79.51 m complete at 0.693 s.
+Layer 11/32 at  87.65 m complete at 0.808 s.
+Layer 12/32 at  96.21 m complete at 0.993 s.
+Layer 13/32 at 105.19 m complete at 1.204 s.
+Layer 14/32 at 114.59 m complete at 1.423 s.
+Layer 15/32 at 124.41 m complete at 1.638 s.
+Layer 16/32 at 134.65 m complete at 1.850 s.
+Layer 17/32 at 145.31 m complete at 2.061 s.
+Layer 18/32 at 156.39 m complete at 2.272 s.
+Layer 19/32 at 167.89 m complete at 2.483 s.
+Layer 20/32 at 179.81 m complete at 2.694 s.
+Layer 21/32 at 192.15 m complete at 2.904 s.
+Layer 22/32 at 204.91 m complete at 3.114 s.
+Layer 23/32 at 218.09 m complete at 3.324 s.
+Layer 24/32 at 231.69 m complete at 3.535 s.
+Layer 25/32 at 245.71 m complete at 3.745 s.
+Layer 26/32 at 260.15 m complete at 3.955 s.
+Layer 27/32 at 275.01 m complete at 4.165 s.
+Layer 28/32 at 290.29 m complete at 4.374 s.
+Layer 29/32 at 305.99 m complete at 4.585 s.
+Layer 30/32 at 322.11 m complete at 4.795 s.
+Layer 31/32 at 338.65 m complete at 5.005 s.
+Layer 32/32 at 355.61 m complete at 5.214 s.
+Saved 100663392 bytes in 5.237 s.
+SHA256 302dfe3620f8270959eca9d045624d4b8733abc0d4364e53f4400c8c699fe14f montclair
+Regional survey harlem 3056 -8668 0
+CUDA NVIDIA H200 (compute 9.0)
+9752 roof patches, 149.75m peak. 512 x 512 x 32 probes, 512 directions x 246 rings.
+Sun visibility complete at 0.438 s.
+Layer  1/32 at   1.15 m complete at 0.548 s.
+Layer  2/32 at   5.51 m complete at 0.658 s.
+Layer  3/32 at  10.29 m complete at 0.770 s.
+Layer  4/32 at  15.49 m complete at 0.905 s.
+Layer  5/32 at  21.11 m complete at 1.047 s.
+Layer  6/32 at  27.15 m complete at 1.203 s.
+Layer  7/32 at  33.61 m complete at 1.383 s.
+Layer  8/32 at  40.49 m complete at 1.571 s.
+Layer  9/32 at  47.79 m complete at 1.764 s.
+Layer 10/32 at  55.51 m complete at 1.969 s.
+Layer 11/32 at  63.65 m complete at 2.175 s.
+Layer 12/32 at  72.21 m complete at 2.380 s.
+Layer 13/32 at  81.19 m complete at 2.587 s.
+Layer 14/32 at  90.59 m complete at 2.797 s.
+Layer 15/32 at 100.41 m complete at 3.008 s.
+Layer 16/32 at 110.65 m complete at 3.220 s.
+Layer 17/32 at 121.31 m complete at 3.430 s.
+Layer 18/32 at 132.39 m complete at 3.642 s.
+Layer 19/32 at 143.89 m complete at 3.853 s.
+Layer 20/32 at 155.81 m complete at 4.064 s.
+Layer 21/32 at 168.15 m complete at 4.275 s.
+Layer 22/32 at 180.91 m complete at 4.487 s.
+Layer 23/32 at 194.09 m complete at 4.699 s.
+Layer 24/32 at 207.69 m complete at 4.910 s.
+Layer 25/32 at 221.71 m complete at 5.122 s.
+Layer 26/32 at 236.15 m complete at 5.333 s.
+Layer 27/32 at 251.01 m complete at 5.544 s.
+Layer 28/32 at 266.29 m complete at 5.756 s.
+Layer 29/32 at 281.99 m complete at 5.967 s.
+Layer 30/32 at 298.11 m complete at 6.180 s.
+Layer 31/32 at 314.65 m complete at 6.391 s.
+Layer 32/32 at 331.61 m complete at 6.602 s.
+Saved 100663392 bytes in 6.627 s.
+SHA256 debb1b3579dc00561af30dee8aae074f75fb3f359476e57cf7cc7451ffd53c01 harlem
+Regional survey liberty -5580 5296 0
+CUDA NVIDIA H200 (compute 9.0)
+1458 roof patches, 240.90m peak. 512 x 512 x 32 probes, 512 directions x 246 rings.
+Sun visibility complete at 0.537 s.
+Layer  1/32 at   1.15 m complete at 0.636 s.
+Layer  2/32 at   5.51 m complete at 0.841 s.
+Layer  3/32 at  10.29 m complete at 1.040 s.
+Layer  4/32 at  15.49 m complete at 1.237 s.
+Layer  5/32 at  21.11 m complete at 1.435 s.
+Layer  6/32 at  27.15 m complete at 1.635 s.
+Layer  7/32 at  33.61 m complete at 1.834 s.
+Layer  8/32 at  40.49 m complete at 2.034 s.
+Layer  9/32 at  47.79 m complete at 2.234 s.
+Layer 10/32 at  55.51 m complete at 2.435 s.
+Layer 11/32 at  63.65 m complete at 2.636 s.
+Layer 12/32 at  72.21 m complete at 2.835 s.
+Layer 13/32 at  81.19 m complete at 3.035 s.
+Layer 14/32 at  90.59 m complete at 3.234 s.
+Layer 15/32 at 100.41 m complete at 3.436 s.
+Layer 16/32 at 110.65 m complete at 3.636 s.
+Layer 17/32 at 121.31 m complete at 3.835 s.
+Layer 18/32 at 132.39 m complete at 4.034 s.
+Layer 19/32 at 143.89 m complete at 4.233 s.
+Layer 20/32 at 155.81 m complete at 4.434 s.
+Layer 21/32 at 168.15 m complete at 4.633 s.
+Layer 22/32 at 180.91 m complete at 4.833 s.
+Layer 23/32 at 194.09 m complete at 5.033 s.
+Layer 24/32 at 207.69 m complete at 5.232 s.
+Layer 25/32 at 221.71 m complete at 5.431 s.
+Layer 26/32 at 236.15 m complete at 5.631 s.
+Layer 27/32 at 251.01 m complete at 5.831 s.
+Layer 28/32 at 266.29 m complete at 6.031 s.
+Layer 29/32 at 281.99 m complete at 6.231 s.
+Layer 30/32 at 298.11 m complete at 6.432 s.
+Layer 31/32 at 314.65 m complete at 6.631 s.
+Layer 32/32 at 331.61 m complete at 6.830 s.
+Saved 100663392 bytes in 6.855 s.
+SHA256 227aa58ca93a8cedc807917a1afd8cf291ff478306b74c276dd9cb3263b5497b liberty

@@ -1,0 +1,5 @@
+bind.dat: OK
+cavity.cu: OK
+cavity.slurm: OK
+58059 vertices, 112396 triangles, 4096 samples per vertex, 6229 creases
+44a3a986014c962c96f4a14bd4e0ccab27bc22fdb4988a46fd2e599229de7b95  suit.ao

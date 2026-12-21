@@ -1,0 +1,36 @@
+Field princeton
+NVIDIA H200, 1024 rays, 4 diffuse scattering events, 4642 mapped pieces
+layer 4 of 24 in 0.81 seconds
+layer 8 of 24 in 0.88 seconds
+layer 12 of 24 in 1.03 seconds
+layer 16 of 24 in 1.16 seconds
+layer 20 of 24 in 1.30 seconds
+layer 24 of 24 in 1.42 seconds
+princeton 0393e974369fec1b7cb17c8882042fe7d2a698b6c1ba744ddd434e8197e57722
+Field village
+NVIDIA H200, 1024 rays, 4 diffuse scattering events, 28794 mapped pieces
+layer 4 of 24 in 0.51 seconds
+layer 8 of 24 in 0.80 seconds
+layer 12 of 24 in 1.13 seconds
+layer 16 of 24 in 1.43 seconds
+layer 20 of 24 in 1.72 seconds
+layer 24 of 24 in 1.98 seconds
+village f0792fb106db4b1f054450870b9bff9bff98b21dcd48b081e04bd917ae66ecbb
+Field jersey
+NVIDIA H200, 1024 rays, 4 diffuse scattering events, 4138 mapped pieces
+layer 4 of 24 in 0.63 seconds
+layer 8 of 24 in 0.93 seconds
+layer 12 of 24 in 1.24 seconds
+layer 16 of 24 in 1.54 seconds
+layer 20 of 24 in 1.81 seconds
+layer 24 of 24 in 2.06 seconds
+jersey 3c40125810d2979b568f88c3fb6fa73cae6170c77d5c8f989d7ff6d1b55da521
+Field harlem
+NVIDIA H200, 1024 rays, 4 diffuse scattering events, 9752 mapped pieces
+layer 4 of 24 in 0.49 seconds
+layer 8 of 24 in 0.65 seconds
+layer 12 of 24 in 0.88 seconds
+layer 16 of 24 in 1.10 seconds
+layer 20 of 24 in 1.30 seconds
+layer 24 of 24 in 1.46 seconds
+harlem 7d56f519132e7a43b8c5bbf8ed31bf456b01b03c05cccf8a43a2fa628f09e923

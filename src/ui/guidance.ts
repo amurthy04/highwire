@@ -310,7 +310,7 @@ export function swingLesson(m:Flight,mode:PadMode,settings:LessonSettings,casts:
     const rate=m.reelSpeed??0,reel=key('G','LB')
     const feeding=m.feeding??rate< -1.2,reeling=m.reeling??rate>1.2
     const teach=m.extended&&casts<9&&!catching&&!m.invertReel&&m.vel
-    if(teach&&climbing(m)&&(!line||line.carried))
+    if(teach&&!feeding&&climbing(m)&&(!line||line.carried))
       return (reeling?'Reeling in · ':'')+letGo+swing+' to climb'
     // At contact and on reversals the motor can briefly be at rest
     // with plenty of line available. Follow the requested direction.

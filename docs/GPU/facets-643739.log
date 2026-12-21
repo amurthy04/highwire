@@ -1,0 +1,6 @@
+facets.cu: OK
+facets.slurm: OK
+height.bin.gz: OK
+NVIDIA H200, 21233664 texels, 192 azimuths, 72 range samples, 528 samples per cell edge
+05c01a5cd202c20698b8cb7cec5fc5889c6ef7cf559c571914a5e7e72206bd7a  aperture.bin
+cf7a3ae6839bb08bd476655d67ab8696f493c3ceceab8ee73055de6c5ebe819b  aperture.bin.gz

@@ -1,0 +1,36 @@
+Field cornell
+NVIDIA H200, 1024 rays, 4 diffuse scattering events, 5666 mapped pieces
+layer 4 of 24 in 0.42 seconds
+layer 8 of 24 in 0.46 seconds
+layer 12 of 24 in 0.51 seconds
+layer 16 of 24 in 0.60 seconds
+layer 20 of 24 in 0.74 seconds
+layer 24 of 24 in 0.92 seconds
+cornell 50ef927c13deb5ac06b6740ccae6f4bdde1844824995fda0c5af310555168fc8
+Field financial
+NVIDIA H200, 1024 rays, 4 diffuse scattering events, 9922 mapped pieces
+layer 4 of 24 in 0.77 seconds
+layer 8 of 24 in 1.06 seconds
+layer 12 of 24 in 1.37 seconds
+layer 16 of 24 in 1.70 seconds
+layer 20 of 24 in 2.02 seconds
+layer 24 of 24 in 2.32 seconds
+financial 2ace32d179cfaf284a8de47049c0617479e16b314900d76afc7c1dc96838c543
+Field newark
+NVIDIA H200, 1024 rays, 4 diffuse scattering events, 9397 mapped pieces
+layer 4 of 24 in 0.52 seconds
+layer 8 of 24 in 0.74 seconds
+layer 12 of 24 in 0.96 seconds
+layer 16 of 24 in 1.16 seconds
+layer 20 of 24 in 1.33 seconds
+layer 24 of 24 in 1.49 seconds
+newark e1dda572ba8098f335d4a03d611a8a409997977bb319bcbe4ecfde502411c5ff
+Field liberty
+NVIDIA H200, 1024 rays, 4 diffuse scattering events, 1458 mapped pieces
+layer 4 of 24 in 0.55 seconds
+layer 8 of 24 in 0.77 seconds
+layer 12 of 24 in 1.00 seconds
+layer 16 of 24 in 1.24 seconds
+layer 20 of 24 in 1.47 seconds
+layer 24 of 24 in 1.68 seconds
+liberty a067dac7eb393c6606805146b5874ab093f04c08afb9500b36a839e2e5d78a89
