@@ -1,0 +1,39 @@
+NYC Orthos 2024
+© City of New York, Office of Technology and Innovation (NYC OTI)
+Licensed under Creative Commons Attribution 4.0 International
+https://creativecommons.org/licenses/by/4.0/
+
+City imagery item
+https://nyc.maps.arcgis.com/home/item.html?id=423f15185bd04f8dad8d99fba736772f
+
+City metadata, capture dates and license
+https://github.com/CityOfNewYork/nyc-geo-metadata/blob/main/Metadata/Metadata_AerialImagery.md
+
+Public Web Mercator service, NYC Orthos 2024
+https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer
+
+The City lists the source as six-inch true orthophotography captured
+March 14–24, 2024. Highwire samples the published EPSG:3857 tiles,
+reprojects them into the local map grid, estimates surface colour with
+reduced baked lighting, and encodes overlapping WebP pages. The game
+blends these colours with its own weathering and lighting on selected
+flat roofs. This is an adaptation. No endorsement is implied.
+
+The selected cells cover parts of Manhattan, Brooklyn, Queens and the
+Bronx. District names describe acquisition groups with approximate
+boundaries. The reported grid area includes streets, water and other
+surfaces where the game does not use these photographs.
+
+Each filename x_z.webp identifies a north-up square. The northwest
+corner of its core is (256x, 256z) game metres, with X eastward and
+Z southward. Longitude = X / 84400 − 73.9857 and latitude = 40.7484 −
+Z / 111111. The 256 m core occupies 960 pixels in a 1024-pixel image
+or 480 pixels in a 512-pixel image. The remaining pixels overlap the
+adjacent cells for filtering. The converter requests Web Mercator zoom
+19 for the larger images and zoom 18 for the smaller ones. The service
+or converter can resample lower zooms to fill missing source tiles.
+Pixel spacing does not imply survey accuracy.
+
+Build script     tools/city/orthophoto.py
+Selection        tools/city/roof-pages.json
+Page index       manifest.json
